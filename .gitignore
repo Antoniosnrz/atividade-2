@@ -1,0 +1,12 @@
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+*.log
+
+# Ambiente local
+.env
+.env.*
