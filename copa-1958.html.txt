@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copa de 1958</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="copas.css">
+</head>
+
+<body>
+    <!-- ===================== BARRA DE PROGRESSO ===================== -->
+    <div class="barra-progresso" id="barra-progresso"></div>
+    
+    <header>
+        <h1>Continuação da segunda atividade!</h1>
+        <p>O primeiro título da Seleção Brasileira</p>
+    </header>
+
+    <nav>
+        <ul class="menu-navegacao">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="campo.html">Seleção</a></li>
+        </ul> 
+    </nav>
+
+    <main class="copa-pagina">
+
+        <section class="capa-copa">
+            <p class="ano">1958</p>
+            <p class="titulo-resultado">Brasil 5 x 2 Suécia | Esquadrão de Ouro é campeão pela 1ª vez</p>
+            <img class="foto-capa revelar" src="imagens/brasil-58.jpg" alt="Seleção brasileira campeã em 1958">
+            <div class="resumo revelar">
+                <p>
+                    A ascensão do menino Pelé, a chegada de Garrincha e a caminhada de Didi: o primeiro
+                    triunfo da Seleção Brasileira numa Copa do Mundo aconteceu no Estádio Rasunda,
+                    em Solna, na Suécia. Oito anos depois do trauma do Maracanazo, o Brasil se tornou,
+                    enfim, campeão mundial. e começou ali sua história como único pentacampeão da
+                    competição.
+                </p>
+            </div>
+        </section>
+
+        <div class="ficha-rapida revelar">
+            <div class="item">
+                <span class="rotulo">Sede</span>
+                <span class="valor">Suécia</span>
+            </div>
+            <div class="item">
+                <span class="rotulo">Técnico</span>
+                <span class="valor">Vicente Feola</span>
+            </div>
+            <div class="item">
+                <span class="rotulo">Capitão</span>
+                <span class="valor">Bellini</span>
+            </div>
+            <div class="item">
+                <span class="rotulo">Final</span>
+                <span class="valor">29/06/1958</span>
+            </div>
+        </div>
+
+        <!-- ===================== CAMPANHA ===================== -->
+        <section class="secao-copa">
+            <h2 class="titulo-secao-copa revelar">A Campanha</h2>
+            <div class="texto-campanha">
+
+                <p class="abertura revelar">
+                    Em 1958, na Suécia, o Brasil não foi apenas em busca de uma taça: foi exorcizar
+                    os fantasmas do passado e provar ao mundo o verdadeiro peso da camisa
+                    canarinho. O que começou como uma campanha cautelosa terminou como a
+                    maior revolução técnica e tática da história do futebol mundial.
+                </p>
+
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-58/gol-nilton.jpeg" alt="Momento do gol de Nílton Santos">
+                        <p class="legenda">Nílton Santos marcando contra a Áustria</p>
+                    </figure>
+                    <p>
+                        A caminhada começou em Uddevalla, ainda sem Pelé — que se recuperava de
+                        uma pancada no joelho — e sem Garrincha, que disputava a posição de titular.
+                        Mesmo assim, o Brasil goleou a Áustria com autoridade, com destaque para um
+                        golaço do lateral-esquerdo Nílton Santos e dois gols do atacante Mazzola.
+                    </p>
+                </div>
+
+                <div class="bloco-campanha esquerda revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-58/campanha-ingalterra.jpeg" alt="Goleiro Gylmar em disputa aérea na área brasileira">
+                        <p class="legenda">Zamolla em uma disputa aérea na área adversária</p>
+                    </figure>
+                    <p>
+                        O segundo confronto, contra a Inglaterra em Gotemburgo, foi uma batalha tática
+                        sem gols — o primeiro 0 a 0 da história das Copas do Mundo. O resultado parecia
+                        amargo, mas serviu de estopim para a mudança que mudaria o rumo da equipe:
+                        a comissão técnica promoveu as entradas de Zito, Garrincha e do jovem Pelé,
+                        de apenas 17 anos.
+                    </p>
+                </div>
+
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-58/campanha-urss-pele.jpeg" alt="Pelé com os jogadores da URSS ao final da partida">
+                        <p class="legenda">Pelé com os jogadores da URSS ao final da partida</p>
+                    </figure>
+                    <p>
+                        Contra a União Soviética, o trio estreou com um início avassalador. Garrincha
+                        entortou a defesa adversária com seus dribles, Pelé carimbou a trave e Vavá
+                        marcou os dois gols da vitória que carimbou a classificação brasileira.
+                    </p>
+                </div>
+
+                <div class="bloco-campanha esquerda revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-58/campanha-urss-garrincha.jpg" alt="Garrincha partindo em velocidade para cima dos marcadores soviéticos">
+                        <p class="legenda">Garrincha partindo em velocidade para cima dos marcadores soviéticos, com o goleiro Lev Yashin atento ao fundo</p>
+                    </figure>
+                    <p>
+                        Nas quartas de final, o País de Gales amarrou o jogo com uma retranca difícil
+                        de superar — até que, no segundo tempo, Pelé recebeu de costas para o gol,
+                        aplicou um lençol no zagueiro e finalizou no canto: o primeiro gol da carreira
+                        do camisa 10 em Copas do Mundo, e a vaga na semifinal.
+                    </p>
+                </div>
+
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-58/campanha-gales-garrincha.jpg" alt="Pelé comemorando o gol contra o País de Gales">
+                        <p class="legenda">Garrincha entortando a defesa adversária</p>
+                    </figure>
+                    <p>
+                        Na semifinal, veio o teste definitivo: a França de Just Fontaine, artilheiro
+                        histórico das Copas. O primeiro tempo terminou 2 a 1 para o Brasil, com gols de
+                        Vavá e Didi. No segundo tempo, Pelé fez um hat-trick — três gols — e
+                        transformou o clássico numa exibição de gala.
+                    </p>
+                </div>
+
+                <div class="bloco-campanha esquerda revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-58/campanha-franca.jpg" alt="Pelé celebrando gol contra a França, erguido pelos companheiros">
+                        <p class="legenda">Momento exato do gol de Pelé contra a França</p>
+                    </figure>
+                    <p>
+                        Na grande final, contra a Suécia anfitriã e sob pressão de um estádio lotado em
+                        Solna, os suecos abriram o placar aos 4 minutos. O Brasil não se abalou: Didi
+                        pegou a bola no fundo da própria rede, caminhou calmamente até o meio-campo
+                        e avisou que o time ainda ia ganhar. A reação foi avassaladora — Vavá virou o
+                        jogo ainda no primeiro tempo, e na segunda etapa Pelé marcou um gol
+                        antológico de chapéu, Zagallo ampliou e o camisa 10 fechou a conta de cabeça.
+                    </p>
+                </div>
+
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-58/campanha-suecia.jpeg" alt="O momento exato do gol antológico de Pelé">
+                        <p class="legenda">O momento exato do gol antológico de Pelé</p>
+                    </figure>
+                    <p>
+                        O placar de 5 a 2 segue, até hoje, como o maior número de gols marcados por
+                        uma seleção em uma final de Copa do Mundo. O Brasil, finalmente, era
+                        Campeão do Mundo.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===================== ELENCO ===================== -->
+        <section class="secao-copa">
+            <h2 class="titulo-secao-copa revelar">Os Campeões de 1958</h2>
+
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Goleiros</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/gilmar.jpg" alt="Gilmar">
+                        <span class="nome-curto">Gilmar</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/gilmar.jpg" alt="Gilmar">
+                            <p class="nome-card">Gilmar</p>
+                            <p>Corinthians</p>
+                            <p class="feitos">Goleiro titular da campanha</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/castilho.jpeg" alt="Castilho">
+                        <span class="nome-curto">Castilho</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/castilho.jpeg" alt="Castilho">
+                            <p class="nome-card">Castilho</p>
+                            <p>Fluminense</p>
+                            <p class="feitos">Goleiro reserva</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Defensores</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/djalma.jpg" alt="Djalma Santos">
+                        <span class="nome-curto">Djalma Santos</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/djalma.jpg" alt="Djalma Santos">
+                            <p class="nome-card">Djalma Santos</p>
+                            <p>Portuguesa</p>
+                            <p class="feitos">Lateral-direito titular</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/nilton.jpg" alt="Nilton Santos">
+                        <span class="nome-curto">Nilton Santos</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/nilton.jpg" alt="Nilton Santos">
+                            <p class="nome-card">Nilton Santos</p>
+                            <p>Botafogo</p>
+                            <p class="feitos">Lateral-esquerdo, a "Enciclopédia"</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/sordi.jpg" alt="De Sordi">
+                        <span class="nome-curto">De Sordi</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/sordi.jpg" alt="De Sordi">
+                            <p class="nome-card">De Sordi</p>
+                            <p>São Paulo</p>
+                            <p class="feitos">Lateral</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/orlando.jpg" alt="Orlando">
+                        <span class="nome-curto">Orlando</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/orlando.jpg" alt="Orlando">
+                            <p class="nome-card">Orlando</p>
+                            <p>Vasco da Gama</p>
+                            <p class="feitos">Zagueiro</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/bellini.jpeg" alt="Bellini">
+                        <span class="nome-curto">Bellini (C)</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/bellini.jpeg" alt="Bellini">
+                            <p class="nome-card">Bellini</p>
+                            <p>Vasco da Gama</p>
+                            <p class="feitos">Capitão — ergueu a taça</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/mauro.jpeg" alt="Mauro">
+                        <span class="nome-curto">Mauro</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/mauro.jpeg" alt="Mauro">
+                            <p class="nome-card">Mauro</p>
+                            <p>São Paulo</p>
+                            <p class="feitos">Zagueiro</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/zozimo.jpg" alt="Zózimo">
+                        <span class="nome-curto">Zózimo</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/zozimo.jpg" alt="Zózimo">
+                            <p class="nome-card">Zózimo</p>
+                            <p>Bangu</p>
+                            <p class="feitos">Zagueiro</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Meio-Campistas</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/zito.jpg" alt="Zito">
+                        <span class="nome-curto">Zito</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/zito.jpg" alt="Zito">
+                            <p class="nome-card">Zito</p>
+                            <p>Santos</p>
+                            <p class="feitos">Volante, rearranjo tático</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/didi.jpg" alt="Didi">
+                        <span class="nome-curto">Didi</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/didi.jpg" alt="Didi">
+                            <p class="nome-card">Didi</p>
+                            <p>Botafogo</p>
+                            <p class="feitos">O "Príncipe Etíope"</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/dino.jpeg" alt="Dino Sani">
+                        <span class="nome-curto">Dino Sani</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/dino.jpeg" alt="Dino Sani">
+                            <p class="nome-card">Dino Sani</p>
+                            <p>São Paulo</p>
+                            <p class="feitos">Meio-campista</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/moacir.jpg" alt="Moacir">
+                        <span class="nome-curto">Moacir</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/moacir.jpg" alt="Moacir">
+                            <p class="nome-card">Moacir</p>
+                            <p>Flamengo</p>
+                            <p class="feitos">Meio-campista</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Atacantes</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/pele.jpg" alt="Pelé">
+                        <span class="nome-curto">Pelé</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/pele.jpg" alt="Pelé">
+                            <p class="nome-card">Pelé</p>
+                            <p>Santos</p>
+                            <p class="feitos">17 anos, 2 gols na final</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/garrincha.jpg" alt="Garrincha">
+                        <span class="nome-curto">Garrincha</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/garrincha.jpg" alt="Garrincha">
+                            <p class="nome-card">Garrincha</p>
+                            <p>Botafogo</p>
+                            <p class="feitos">Ponta-direita, anjo de pernas tortas</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/vava.jpg" alt="Vavá">
+                        <span class="nome-curto">Vavá</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/vava.jpg" alt="Vavá">
+                            <p class="nome-card">Vavá</p>
+                            <p>Vasco da Gama</p>
+                            <p class="feitos">Artilheiro do Brasil, 2 gols na final</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/mazzola.jpg" alt="Mazzola">
+                        <span class="nome-curto">Mazzola</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/mazzola.jpg" alt="Mazzola">
+                            <p class="nome-card">Mazzola</p>
+                            <p>Palmeiras</p>
+                            <p class="feitos">Atacante</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/dida.jpg" alt="Dida">
+                        <span class="nome-curto">Dida</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/dida.jpg" alt="Dida">
+                            <p class="nome-card">Dida</p>
+                            <p>Flamengo</p>
+                            <p class="feitos">Atacante</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/joel.jpeg" alt="Joel">
+                        <span class="nome-curto">Joel</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/joel.jpeg" alt="Joel">
+                            <p class="nome-card">Joel</p>
+                            <p>Flamengo</p>
+                            <p class="feitos">Atacante, titular na estreia</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/pepe.jpg" alt="Pepe">
+                        <span class="nome-curto">Pepe</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/pepe.jpg" alt="Pepe">
+                            <p class="nome-card">Pepe</p>
+                            <p>Santos</p>
+                            <p class="feitos">Atacante</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-58/zagallo.jpeg" alt="Zagallo">
+                        <span class="nome-curto">Zagallo</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-58/zagallo.jpeg" alt="Zagallo">
+                            <p class="nome-card">Zagallo</p>
+                            <p>Botafogo</p>
+                            <p class="feitos">Ponta-esquerda, fez gol na final</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== TIMELINE ===================== -->
+        <section class="secao-copa">
+            <h2 class="titulo-secao-copa revelar">A Caminhada Até o Título</h2>
+            <div class="timeline-jogos">
+
+                <div class="jogo-linha esquerda revelar">
+                    <div class="lance-jogo">
+                        <img src="videos-imagens-58/brasil-austria.jpeg" alt="Brasil x Áustria 1958">
+                        <video src="videos-imagens-58/brasil-austria.mp4" loop muted></video>
+                    </div>
+                    <div class="ponto-timeline"></div>
+                    <div class="info-jogo">
+                        <span class="fase">Fase de grupos — Uddevalla</span>
+                        <p class="placar-jogo">Brasil 3 x 0 Áustria</p>
+                        <p class="gols-jogo">Gols: Nílton Santos, Mazzola (2)</p>
+                    </div>
+                </div>
+
+                <div class="jogo-linha direita revelar">
+                    <div class="lance-jogo">
+                        <img src="videos-imagens-58/brasil-inglaterra.jpg" alt="Brasil x Inglaterra 1958">
+                        <video src="videos-imagens-58/brasil-inglaterra.mp4" loop muted></video>
+                    </div>
+                    <div class="ponto-timeline"></div>
+                    <div class="info-jogo">
+                        <span class="fase">Fase de grupos — Gotemburgo</span>
+                        <p class="placar-jogo">Brasil 0 x 0 Inglaterra</p>
+                        <p class="gols-jogo">Primeiro 0 a 0 da história das Copas</p>
+                    </div>
+                </div>
+
+                <div class="jogo-linha esquerda revelar">
+                    <div class="lance-jogo">
+                        <img src="videos-imagens-58/brasil-urs.jpg" alt="Brasil x União Soviética 1958">
+                        <video src="videos-imagens-58/brasil-urs.mp4" loop muted></video>
+                    </div>
+                    <div class="ponto-timeline"></div>
+                    <div class="info-jogo">
+                        <span class="fase">Fase de grupos</span>
+                        <p class="placar-jogo">Brasil 2 x 0 União Soviética</p>
+                        <p class="gols-jogo">Gols: Vavá (2) — estreia de Pelé e Garrincha</p>
+                    </div>
+                </div>
+
+                <div class="jogo-linha direita revelar">
+                    <div class="lance-jogo">
+                        <img src="videos-imagens-58/brasil-paisgales.jpg" alt="Brasil x País de Gales 1958">
+                        <video src="videos-imagens-58/brasil-gales.mp4" loop muted></video>
+                    </div>
+                    <div class="ponto-timeline"></div>
+                    <div class="info-jogo">
+                        <span class="fase">Quartas de final</span>
+                        <p class="placar-jogo">Brasil 1 x 0 País de Gales</p>
+                        <p class="gols-jogo">Gol: Pelé — seu primeiro em Copas do Mundo</p>
+                    </div>
+                </div>
+
+                <div class="jogo-linha esquerda revelar">
+                    <div class="lance-jogo">
+                        <img src="videos-imagens-58/brasil-franca.jpg" alt="Brasil x França 1958">
+                        <video src="videos-imagens-58/brasil-franca.mp4" loop muted></video>
+                    </div>
+                    <div class="ponto-timeline"></div>
+                    <div class="info-jogo">
+                        <span class="fase">Semifinal</span>
+                        <p class="placar-jogo">Brasil 5 x 2 França</p>
+                        <p class="gols-jogo">Gols: Vavá, Didi, Pelé (3 — hat-trick)</p>
+                    </div>
+                </div>
+
+                <div class="jogo-linha direita revelar">
+                    <div class="lance-jogo">
+                        <img src="videos-imagens-58/brasil-suecia.jpeg" alt="Final Brasil x Suécia 1958">
+                        <video src="videos-imagens-58/brasil-suecia.mp4" loop muted></video>
+                    </div>
+                    <div class="ponto-timeline"></div>
+                    <div class="info-jogo">
+                        <span class="fase">Final — 29/06/1958</span>
+                        <p class="placar-jogo">Brasil 5 x 2 Suécia</p>
+                        <p class="gols-jogo">Gols: Vavá (2), Pelé (2), Zagallo</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===================== NAVEGAÇÃO ENTRE COPAS ===================== -->
+        <nav class="nav-copas revelar">
+            <span class="espaco-nav"></span>
+            <a href="copa-1962.html">
+                <span class="rotulo-nav">Próxima copa »</span>
+                <span class="ano-nav">1962</span>
+            </a>
+        </nav>
+
+    </main>
+
+    <footer>
+        <img src="imagens/iserj.png" alt="logo-iserj" class="logo-iserj">
+        <p>Antônio Carlos | Turma 1107 | Ferramentas para Web | ISERJ 2026</p>
+    </footer>
+
+    <script src="copas.js"></script>
+
+</body>
+</html>

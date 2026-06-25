@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copa de 1962</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="copas.css">
+</head>
+<body>
+
+    <!-- ===================== BARRA DE PROGRESSO ===================== -->
+    <div class="barra-progresso" id="barra-progresso"></div>
+
+    <header>
+        <h1>Continuação da segunda atividade!</h1>
+        <p>O Segundo título da Seleção Brasileira</p>
+    </header>
+
+    <nav>
+        <ul class="menu-navegacao">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="campo.html">Seleção</a></li>
+        </ul>
+    </nav>
+
+    <main class="copa-pagina">
+
+        <section class="capa-copa">
+            <p class="ano">1962</p>
+            <p class="titulo-resultado">Brasil 3 x 1 Chile | Esquadrão de Ouro é campeão pela 2ª vez</p>
+            <img class="foto-capa revelar" src="videos-imagens-62/1962.jpg" alt="Seleção brasileira-1962">
+            <div class="resumo revelar">
+                <p>
+                    A confirmação de uma geração inesquecível, a força de Garrincha e a superação de um time sem Pelé nas fases finais marcaram a Copa de 1962. No Chile, o Brasil mostrou poder coletivo, venceu a Tchecoslováquia na decisão e conquistou o bicampeonato mundial, consolidando de vez a Seleção como uma das maiores forças do futebol. Foi ali que o país provou que sua grandeza não dependia só de um astro, mas de uma equipe pronta para escrever mais uma página histórica.
+                </p>
+            </div>
+        </section>
+
+        <div class="ficha-rapida revelar">
+            <div class="item">
+                <span class="rotulo">Sede</span>
+                <span class="valor">Chile</span>
+            </div>
+            <div class="item">
+                <span class="rotulo">Técnico</span>
+                <span class="valor">Aymoré Moreira</span>
+            </div>
+            <div class="item">
+                <span class="rotulo">Capitão</span>
+                <span class="valor"> Mauro Ramos</span>
+            </div>
+            <div class="item">
+                <span class="rotulo">Final</span>
+                <span class="valor">17/06/1962</span>
+            </div>
+        </div>
+
+        <!-- ===================== CAMPANHA ===================== -->
+        <section class="secao-copa">
+            <h2 class="titulo-secao-copa revelar">A Campanha</h2>
+            <div class="texto-campanha">
+
+                <p class="abertura revelar">Se em 1958 o mundo conheceu a genialidade de Pelé e Garrincha juntos, a Copa de 1962, no Chile, foi o palco onde o Brasil provou a força absurda do seu elenco e viu o "Anjo das Pernas Tortas" carregar uma nação nas costas. Com uma base muito parecida com a do primeiro título, a Seleção precisou se reinventar após um drama logo no início do torneio.
+                </p>
+
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-62/campanha-mexico.jpg" alt="Momento do gol de Nílton Santos">
+                        <p class="legenda">Garrincha finalizando Contra México</p>
+                    </figure>
+                    <p>
+                       O Brasil estreou em Viña del Mar com o status de franco favorito e atual campeão do mundo. O jogo contra os mexicanos foi duro e muito truncado no primeiro tempo, mas o talento individual resolveu a parada na segunda etapa.
+
+                       Mazzola abriu o placar após um cruzamento preciso de Pelé. Pouco depois, o próprio Pelé fez uma jogada genial: driblou quatro defensores mexicanos e bateu no canto, selando a vitória e mostrando que o Rei estava pronto para o bicampeonato. Mal sabiam os torcedores o drama que estava por vir.
+                    </p>
+                </div>
+
+                <div class="bloco-campanha esquerda revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-62/campanha-checo.jpg" alt="Goleiro Gylmar em disputa aérea na área brasileira">
+                        <p class="legenda">Pelé sofre lesão contra a Checoslováquia</p>
+                    </figure>
+                    <p>
+                        A segunda partida, contra a forte e disciplinada seleção da Checoslováquia, terminou sem gols, mas o resultado foi o que menos importou. Aos 25 minutos do primeiro tempo, ao tentar um chute de longa distância, Pelé sofreu uma grave lesão muscular na coxa.
+
+                        Como na época não eram permitidas substituições, o Rei permaneceu em campo apenas fazendo número, sem poder correr. Em um belo gesto de fair play, os jogadores checos evitaram dar carrinhos ou desarmar o camisa 10 com violência. A partida terminou empatada, mas o Brasil perdia seu maior craque para o restante da Copa.
+                    </p>
+                </div>
+
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-62/campanha-espanha.jpeg" alt="Pelé com os jogadores da URSS ao final da partida">
+                        <p class="legenda">Amarildo e Garrincha comemorando a virada contra a Espanha</p>
+                    </figure>
+                    <p>
+                       O jogo final da fase de grupos era de vida ou morte contra a poderosa Espanha, naturalizada com astros como Puskás. Sem Pelé, o técnico Aymoré Moreira escalou o jovem Amarildo. A Espanha saiu na frente e o Brasil flertou com a eliminação, além de escapar de um pênalti claro não marcado pelo árbitro.
+
+                       Foi aí que a estrela de Amarildo, apelidado de "O Possesso", brilhou. Ele empatou o jogo escorando um cruzamento de Zagallo e, aos 41 minutos do segundo tempo, cabeceou para as redes após uma jogada espetacular de Garrincha pela direita. O Brasil avançava no sufoco.
+                    </p>
+                </div>
+
+                <div class="bloco-campanha esquerda revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-62/campanha-inglaterra.jpg" alt="Garrincha partindo em velocidade para cima dos marcadores soviéticos">
+                        <p class="legenda">Garrincha driblando o lateral inglês pela ponta direita, deixando o adversário desequilibrado no chão</p>
+                    </figure>
+                    <p>
+                       Nas quartas de final, começou oficialmente o "Show de Garrincha". Diante dos ingleses, que tentaram fazer uma marcação implacável, Mané jogou o seu futebol mais puro e irreverente.
+
+                       Ele abriu o placar de cabeça — algo raro na sua carreira. A Inglaterra empatou, mas no segundo tempo Garrincha soltou um chute fortíssimo que o goleiro rebateu nos pés de Vavá, que não perdoou. Para fechar a conta, Garrincha acertou uma "folha seca" espetacular de fora da área. Um jogo antológico que teve até um cachorro invadindo o campo!
+                    </p>
+                </div>
+
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-62/campanha-chile.jpeg" alt="Pelé comemorando o gol contra o País de Gales">
+                        <p class="legenda">Garrincha saindo de campo após expulsão</p>
+                    </figure>
+                    <p>
+                       Na semifinal, o Brasil enfrentou os donos da casa em um clima de extrema hostilidade no Estádio Nacional de Santiago. O Chile tentou intimidar a Seleção com um jogo violento, mas Garrincha estava imparável. Ele marcou os dois primeiros gols do Brasil (um de canhota e outro de cabeça).
+
+                       O Chile diminuiu, mas Vavá marcou mais dois gols para garantir a classificação. O jogo foi tão tenso que Garrincha acabou sendo caçado em campo e, após revidar uma agressão, foi expulso. (Felizmente, após uma manobra diplomática dos bastidores brasileiros, ele foi absolvido e pôde jogar a final).
+                    </p>
+                </div>
+
+                <div class="bloco-campanha esquerda revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-62/campanha-final.jpg" alt="Pelé celebrando gol contra a França, erguido pelos companheiros">
+                        <p class="legenda">O capitão Mauro Ramos erguendo a Taça Jules Rimet bem alto com as duas mãos, cercado por fotógrafos e torcedores no Chile</p>
+                    </figure>
+                    <p>
+                       Na grande final, o reencontro com a Checoslováquia. Dessa vez, os checos saíram na frente com Masopust, aos 15 minutos. A torcida brasileira temeu o pior, mas a reação foi imediata. Apenas dois minutos depois, Amarildo empatou o jogo quase sem ângulo, surpreendendo o lendário goleiro Schrojf.
+
+                       No segundo tempo, o Brasil impôs sua superioridade técnica. Zito virou o jogo de cabeça após um cruzamento perfeito de Amarildo. E, para selar o bicampeonato, o goleiro checo falhou ao tentar segurar uma bola alta sob o sol; a bola sobrou limpa para Vavá empurrar para as redes. O Brasil conquistava o mundo pela segunda vez consecutiva, provando que sua majestade não dependia de um único rei.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===================== ELENCO — COPA DE 1962 ===================== -->
+
+        <section class="secao-copa">
+            <h2 class="titulo-secao-copa revelar">Os Campeões de 1962</h2>
+
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Goleiros</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/gilmar.jpeg" alt="Gilmar">
+                        <span class="nome-curto">Gilmar</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/gilmar.jpeg" alt="Gilmar">
+                            <p class="nome-card">Gilmar</p>
+                            <p>Santos</p>
+                            <p class="feitos">Goleiro titular</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/castilho.jpg" alt="Castilho">
+                        <span class="nome-curto">Castilho</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/castilho.jpg" alt="Castilho">
+                            <p class="nome-card">Castilho</p>
+                            <p>Fluminense</p>
+                            <p class="feitos">Goleiro reserva</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Defensores</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/djalma.jpg" alt="Djalma Santos">
+                        <span class="nome-curto">Djalma Santos</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/djalma.jpg" alt="Djalma Santos">
+                            <p class="nome-card">Djalma Santos</p>
+                            <p>Palmeiras</p>
+                            <p class="feitos">Lateral-direito</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/nilton.jpg" alt="Nilton Santos">
+                        <span class="nome-curto">Nilton Santos</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/nilton.jpg" alt="Nilton Santos">
+                            <p class="nome-card">Nilton Santos</p>
+                            <p>Botafogo</p>
+                            <p class="feitos">Lateral-esquerdo, 37 anos</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/jair.jpg" alt="Jair Marinho">
+                        <span class="nome-curto">Jair Marinho</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/jair.jpg" alt="Jair Marinho">
+                            <p class="nome-card">Jair Marinho</p>
+                            <p>Fluminense</p>
+                            <p class="feitos">Lateral</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/altair.jpg" alt="Altair">
+                        <span class="nome-curto">Altair</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/altair.jpg" alt="Altair">
+                            <p class="nome-card">Altair</p>
+                            <p>Fluminense</p>
+                            <p class="feitos">Lateral</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/mauro.jpg" alt="Mauro">
+                        <span class="nome-curto">Mauro (C)</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/mauro.jpg" alt="Mauro">
+                            <p class="nome-card">Mauro</p>
+                            <p>Santos</p>
+                            <p class="feitos">Zagueiro, capitão da campanha</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/belini.jpeg" alt="Bellini">
+                        <span class="nome-curto">Bellini</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/belini.jpeg" alt="Bellini">
+                            <p class="nome-card">Bellini</p>
+                            <p>São Paulo</p>
+                            <p class="feitos">Zagueiro, capitão em 1958</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/zozimo.jpg" alt="Zózimo">
+                        <span class="nome-curto">Zózimo</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/zozimo.jpg" alt="Zózimo">
+                            <p class="nome-card">Zózimo</p>
+                            <p>Bangu</p>
+                            <p class="feitos">Zagueiro, bicampeão</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/jurandir.jpeg" alt="Jurandir">
+                        <span class="nome-curto">Jurandir</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/jurandir.jpeg" alt="Jurandir">
+                            <p class="nome-card">Jurandir</p>
+                            <p>São Paulo</p>
+                            <p class="feitos">Zagueiro</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Meio-Campistas</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/zito.jpg" alt="Zito">
+                        <span class="nome-curto">Zito</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/zito.jpg" alt="Zito">
+                            <p class="nome-card">Zito</p>
+                            <p>Santos</p>
+                            <p class="feitos">Volante, gol decisivo na final</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/didi.jpeg" alt="Didi">
+                        <span class="nome-curto">Didi</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/didi.jpeg" alt="Didi">
+                            <p class="nome-card">Didi</p>
+                            <p>Botafogo</p>
+                            <p class="feitos">Meio-campo, bicampeão</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/zequinha.jpg" alt="Zequinha">
+                        <span class="nome-curto">Zequinha</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/zequinha.jpg" alt="Zequinha">
+                            <p class="nome-card">Zequinha</p>
+                            <p>Palmeiras</p>
+                            <p class="feitos">Meio-campista</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/mengalvio.jpg" alt="Mengálvio">
+                        <span class="nome-curto">Mengálvio</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/mengalvio.jpg" alt="Mengálvio">
+                            <p class="nome-card">Mengálvio</p>
+                            <p>Santos</p>
+                            <p class="feitos">Meio-campista</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Atacantes</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/garrincha.jpg" alt="Garrincha">
+                        <span class="nome-curto">Garrincha</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/garrincha.jpg" alt="Garrincha">
+                            <p class="nome-card">Garrincha</p>
+                            <p>Botafogo</p>
+                            <p class="feitos">4 gols e 3 assistências</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/zagallo.jpeg" alt="Zagallo">
+                        <span class="nome-curto">Zagallo</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/zagallo.jpeg" alt="Zagallo">
+                            <p class="nome-card">Zagallo</p>
+                            <p>Botafogo</p>
+                            <p class="feitos">Ponta-esquerda, bicampeão</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/vava.jpg" alt="Vavá">
+                        <span class="nome-curto">Vavá</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/vava.jpg" alt="Vavá">
+                            <p class="nome-card">Vavá</p>
+                            <p>Palmeiras</p>
+                            <p class="feitos">Gol decisivo na final</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/pele.jpeg" alt="Pelé">
+                        <span class="nome-curto">Pelé</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/pele.jpeg" alt="Pelé">
+                            <p class="nome-card">Pelé</p>
+                            <p>Santos</p>
+                            <p class="feitos">Lesionado no 2º jogo</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/jaircosta.jpg" alt="Jair da Costa">
+                        <span class="nome-curto">Jair da Costa</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/jaircosta.jpg" alt="Jair da Costa">
+                            <p class="nome-card">Jair da Costa</p>
+                            <p>Portuguesa</p>
+                            <p class="feitos">Atacante</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/coutinho.jpeg" alt="Coutinho">
+                        <span class="nome-curto">Coutinho</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/coutinho.jpeg" alt="Coutinho">
+                            <p class="nome-card">Coutinho</p>
+                            <p>Santos</p>
+                            <p class="feitos">Atacante</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/amarildo.jpeg" alt="Amarildo">
+                        <span class="nome-curto">Amarildo</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/amarildo.jpeg" alt="Amarildo">
+                            <p class="nome-card">Amarildo</p>
+                            <p>Botafogo</p>
+                            <p class="feitos">"O Possesso", 3 gols decisivos</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-62/pepe.jpg" alt="Pepe">
+                        <span class="nome-curto">Pepe</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-62/pepe.jpg" alt="Pepe">
+                            <p class="nome-card">Pepe</p>
+                            <p>Santos</p>
+                            <p class="feitos">Atacante, bicampeão</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== TIMELINE — COPA DE 1962 ===================== -->
+
+        <section class="secao-copa">
+            <h2 class="titulo-secao-copa revelar">A Caminhada Até o Título</h2>
+            <div class="timeline-jogos">
+
+                <div class="jogo-linha direita revelar">
+                    <div class="lance-jogo">
+                        <img src="videos-imagens-62/tempo-mexico.jpg" alt="Brasil x México 1962">
+                        <video src="videos-imagens-62/brasil-mexico.mp4" loop muted></video>
+                    </div>
+                    <div class="ponto-timeline"></div>
+                    <div class="info-jogo">
+                        <span class="fase">Fase de grupos</span>
+                        <p class="placar-jogo">Brasil 2 x 0 México</p>
+                        <p class="gols-jogo">Gols: Zagallo, Pelé</p>
+                    </div>
+                </div>
+
+                <div class="jogo-linha esquerda revelar">
+                    <div class="lance-jogo">
+                        <img src="videos-imagens-62/tempo-tcheco.jpg" alt="Brasil x Tchecoslováquia 1962 - fase de grupos">
+                        <video src="videos-imagens-62/brasil-tcheco1.mp4" loop muted></video>
+                    </div>
+                    <div class="ponto-timeline"></div>
+                    <div class="info-jogo">
+                        <span class="fase">Fase de grupos</span>
+                        <p class="placar-jogo">Brasil 0 x 0 Tchecoslováquia</p>
+                        <p class="gols-jogo">Pelé sofre lesão muscular e desfalca o restante da Copa</p>
+                    </div>
+                </div>
+
+                <div class="jogo-linha direita revelar">
+                    <div class="lance-jogo">
+                        <img src="videos-imagens-62/historia-espanha.jpg" alt="Brasil x Espanha 1962">
+                        <video src="videos-imagens-62/brasil-espanha.mp4" loop muted></video>
+                    </div>
+                    <div class="ponto-timeline"></div>
+                    <div class="info-jogo">
+                        <span class="fase">Fase de grupos</span>
+                        <p class="placar-jogo">Brasil 2 x 1 Espanha</p>
+                        <p class="gols-jogo">Gols: Amarildo (2) — vira o jogo no lugar de Pelé</p>
+                    </div>
+                </div>
+
+                <div class="jogo-linha esquerda revelar">
+                    <div class="lance-jogo">
+                        <img src="videos-imagens-62/historia-inglaterra.jpeg" alt="Brasil x Inglaterra 1962">
+                        <video src="videos-imagens-62/brasil-inglaterra.mp4" loop muted></video>
+                    </div>
+                    <div class="ponto-timeline"></div>
+                    <div class="info-jogo">
+                        <span class="fase">Quartas de final</span>
+                        <p class="placar-jogo">Brasil 3 x 1 Inglaterra</p>
+                        <p class="gols-jogo">Gols: Garrincha (2), Vavá</p>
+                    </div>
+                </div>
+
+                <div class="jogo-linha direita revelar">
+                    <div class="lance-jogo">
+                        <img src="videos-imagens-62/historia-chile.jpg" alt="Brasil x Chile 1962">
+                        <video src="videos-imagens-62/brasil-chile.mp4" loop muted></video>
+                    </div>
+                    <div class="ponto-timeline"></div>
+                    <div class="info-jogo">
+                        <span class="fase">Semifinal</span>
+                        <p class="placar-jogo">Brasil 4 x 2 Chile</p>
+                        <p class="gols-jogo">Gols: Garrincha (2), Vavá (2) — diante da torcida chilena</p>
+                    </div>
+                </div>
+
+                <div class="jogo-linha esquerda revelar">
+                    <div class="lance-jogo">
+                        <img src="videos-imagens-62/historia-tcheco2.jpg" alt="Final Brasil x Tchecoslováquia 1962">
+                        <video src="videos-imagens-62/brasil-tcheco2.mp4" loop muted></video>
+                    </div>
+                    <div class="ponto-timeline"></div>
+                    <div class="info-jogo">
+                        <span class="fase">Final — 17/06/1962</span>
+                        <p class="placar-jogo">Brasil 3 x 1 Tchecoslováquia</p>
+                        <p class="gols-jogo">Gols: Amarildo, Zito, Vavá</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===================== NAVEGAÇÃO ENTRE COPAS ===================== -->
+        <nav class="nav-copas revelar">
+            <a href="copa-1958.html">
+                <span class="rotulo-nav">« Copa anterior</span>
+                <span class="ano-nav">1958</span>
+            </a>
+            <a href="copa-1970.html">
+                <span class="rotulo-nav">Próxima copa »</span>
+                <span class="ano-nav">1970</span>
+            </a>
+        </nav>
+
+    </main>
+
+    <footer>
+        <img src="imagens/iserj.png" alt="logo-iserj" class="logo-iserj">
+        <p>Antônio Carlos | Turma 1107 | Ferramentas para Web | ISERJ 2026</p>
+    </footer>
+
+    <script src="copas.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <title>Sobre A Seleção</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sobre.css">
+    
+</head>
+
+<body>
+    <!-- ===================== BARRA DE PROGRESSO ===================== -->
+    <div class="barra-progresso" id="barra-progresso"></div>
+
+    <header>
+        <h1>Continuação da segunda atividade!</h1>
+        <p>Um breve resumo da história da seleção brasileira!</p>
+    </header>
+
+    <main> 
+
+        <nav>
+            <ul class="menu-navegacao">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="campo.html">Seleção</a></li>
+            </ul>
+        </nav>
+
+        <section class="historia">
+            <h2 class="titulo-secao">História da Seleção</h2>
+
+            <article class="momento-historico fundacao revelar">
+                <div class="texto">
+                    <h3>Fundação e Primeiro Jogo</h3>
+                    <p> 
+                        Fundada em 1914, a Seleção Brasileira estreou em 21 de julho de 1914 enfrentando o Exeter City no campo do Fluminense, no Rio de Janeiro. O combinado nacional venceu por 2 a 0.
+                    </p>
+                </div>
+                <div class="img">
+                    <img src="imagens/brasil-1914.jpeg" alt="foto-elenco-brasil-1914">
+                </div>
+            </article>
+
+            <article class="momento-historico mundiais revelar">
+                <h3>Caminho Nos Mundiais <small>passe o mouse para ver detalhes | clique para saber mais </small></h3>
+                <p>A Seleção Brasileira é a única equipe pentacampeã da Copa do Mundo.</p>
+
+                <div class="copas">
+                    <a href="copa-1958.html" class="copa">
+                        <img src="imagens/brasil-58.jpg" alt="foto-elenco-brasil-1958">
+                        <video src="videos/brasil-58.mp4" loop muted></video>
+                        <span>1958</span>
+                    </a>
+
+                    <a href="copa-1962.html" class="copa">
+                        <img src="imagens/brasil-62.jpg" alt="foto-elenco-brasil-1962">
+                        <video src="videos/brasil-62.mp4" loop muted></video>
+                        <span>1962</span>
+                    </a>
+
+                    <a href="copa-1970.html" class="copa">
+                        <img src="imagens/brasil-1970.jpeg" alt="foto-elenco-brasil-1970">
+                        <video src="videos/brasil-70.mp4" loop muted></video>
+                        <span>1970</span>
+                    </a>
+
+                    <a href="copa-1994.html" class="copa">
+                        <img src="imagens/brasil-png.jpg" alt="foto-elenco-brasil-1994">
+                        <video src="videos/brasil-94.mp4" loop muted></video>
+                        <span>1994</span>
+                    </a>
+
+                    <a href="copa-2002.html" class="copa">
+                        <img src="imagens/brasil-2002.jpg" alt="foto-elenco-brasil-2002" style="width: 100%; height: auto;">
+                        <video src="videos/brasil-02.mp4" loop muted style="width: 100%; height: auto;"></video>
+                        <span>2002</span>
+                    </a>
+                </div>
+            </article>
+        </section>
+
+        <section class="jogos revelar">
+            <h2>Copa do Mundo 2026 — Grupo C</h2>
+            <table class="tabela-jogos">
+                <thead>
+                    <tr>
+                        <th>Partida</th>
+                        <th>Data</th>
+                        <th>Placar / Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="times">
+                                <img src="imagens/escudo-brasil.png" alt="escudo-brasil" class="escudo">
+                                <span>Brasil</span>
+                                <strong>vs</strong>
+                                <img src="imagens/marrocos.png" alt="escudo-marrocos" class="escudo">
+                                <span>Marrocos</span>
+                            </div>
+                        </td>
+                        <td>13/06/2026</td>
+                        <td>1 x 1 (Encerrado)</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="times">
+                                <img src="imagens/escudo-brasil.png" alt="escudo-brasil" class="escudo">
+                                <span>Brasil</span>
+                                <strong>vs</strong>
+                                <img src="imagens/haiti.png" alt="escudo-haiti" class="escudo">
+                                <span>Haiti</span>
+                            </div>
+                        </td>
+                        <td>19/06/2026</td>
+                        <td>3 x 0 (Encerrado)</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="times">
+                                <img src="imagens/escudo-brasil.png" alt="escudo-brasil" class="escudo">
+                                <span>Brasil</span>
+                                <strong>vs</strong>
+                                <img src="imagens/escócia.png" alt="escudo-escocia" class="escudo">
+                                <span>Escócia</span>
+                            </div>
+                        </td>
+                        <td>24/06/2026</td>
+                        <td>19:00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <img src="imagens/iserj.png" alt="logo-iserj" class="logo-iserj">
+        <p>Antônio Carlos | Turma 1107 | Ferramentas para Web | ISERJ 2026</p>
+    </footer>
+
+    <!-- Incluindo seu script unificado -->
+    <script src="copas.js"></script>
+</body>
+</html>

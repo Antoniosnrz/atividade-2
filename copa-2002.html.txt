@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copa de 2002 - O Pentacampeonato</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="copas.css">
+</head>
+<body>
+
+    <!-- BARRA DE PROGRESSO -->
+    <div class="barra-progresso" id="barra-progresso"></div>
+
+    <header>
+        <h1>Continuação da segunda atividade!</h1>
+        <p>A Família Scolari e o Pentacampeonato</p>
+    </header>
+
+    <nav>
+        <ul class="menu-navegacao">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="campo.html">Seleção</a></li>
+        </ul>
+    </nav>
+
+    <main class="copa-pagina">
+
+        <section class="capa-copa">
+            <p class="ano">2002</p>
+            <p class="titulo-resultado">Brasil 2 x 0 Alemanha | A Redenção de Ronaldo</p>
+            <img class="foto-capa revelar" src="videos-imagens-02/brasil-2002.jpg" alt="Seleção brasileira em 2002">
+            <div class="resumo revelar">
+                <p>
+                    A primeira Copa na Ásia marcou o ressurgimento da Seleção Brasileira após uma eliminatória desastrosa. Sob o comando de Luiz Felipe Scolari, o Brasil formou uma "Família". Com os 3 R's mágicos (Ronaldo, Rivaldo e Ronaldinho Gaúcho) e as alas letais de Cafu e Roberto Carlos, a equipe encantou o mundo, venceu os sete jogos do torneio e bateu a forte Alemanha na final, conquistando o inédito e isolado Pentacampeonato.
+                </p>
+            </div>
+        </section>
+
+        <div class="ficha-rapida revelar">
+            <div class="item"><span class="rotulo">Sedes</span><span class="valor">Japão e Coreia do Sul</span></div>
+            <div class="item"><span class="rotulo">Técnico</span><span class="valor">Felipão</span></div>
+            <div class="item"><span class="rotulo">Capitão</span><span class="valor">Cafu</span></div>
+            <div class="item"><span class="rotulo">Final</span><span class="valor">30/06/2002</span></div>
+        </div>
+
+        <!-- ===================== CAMPANHA ===================== -->
+        <section class="secao-copa">
+            <h2 class="titulo-secao-copa revelar">A Campanha</h2>
+            <div class="texto-campanha">
+
+                <p class="abertura revelar">
+                    A Copa do Mundo de 2002, disputada entre a Coreia do Sul e o Japão, começou para o Brasil como uma travessia cercada de desconfiança e terminou como uma das campanhas mais marcantes da história da Seleção. Depois de uma classificação turbulenta e de muitas dúvidas em torno do elenco, Luiz Felipe Scolari assumiu o comando com a firmeza de quem entendia que aquele grupo precisava mais do que talento: precisava de unidade, de casca e de convicção. Com Cafu na liderança dentro de campo e Ronaldo renascendo no momento certo, o Brasil encontrou um caminho de evolução jogo a jogo até transformar pressão em confiança, sofrimento em força e expectativa em consagração. No fim, a Seleção não apenas conquistou o pentacampeonato; ela se tornou o primeiro país a chegar a cinco títulos mundiais.
+                </p>
+
+                <!-- Jogo 1: Turquia (Fase de Grupos) -->
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-02/campanha-turquia1.jpg" alt="Brasil x Turquia na fase de grupos">
+                        <p class="legenda">Estreia tensa e vitória de virada sobre a Turquia</p>
+                    </figure>
+                    <p>
+                        A estreia aconteceu em 3 de junho de 2002, em Ulsan, e já trouxe o tipo de tensão que costuma definir a alma de uma Copa do Mundo. A Turquia saiu na frente, empurrando o Brasil para um cenário incômodo logo no primeiro jogo, e a partida ganhou aquele ar de prova de fogo que separa campanhas promissoras de trajetórias que se perdem cedo demais. Foi então que a Seleção respondeu como um time que começava a entender a própria dimensão: Ronaldo empatou, o jogo voltou a ficar em aberto e, já nos minutos finais, a vitória veio em um lance de enorme peso emocional, com a virada por 2 a 1 confirmando que o Brasil tinha começado a Copa não com brilho, mas com personalidade. A reação não foi só um resultado; foi a primeira fresta de confiança numa caminhada que ainda estava procurando o próprio ritmo.
+                    </p>
+                </div>
+
+                <!-- Jogo 2: China -->
+                <div class="bloco-campanha esquerda revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-02/campanha-china.jpg" alt="Brasil x China">
+                        <p class="legenda">Goleada sem sustos e a consagração dos 3 R's</p>
+                    </figure>
+                    <p>
+                        Quatro dias depois, em 8 de junho, no Jeju World Cup Stadium, o Brasil enfrentou a China PR e, pela primeira vez naquela Copa, deixou a sensação de que o time estava realmente tomando forma. O jogo começou com um golpe de elegância absoluta: Roberto Carlos abriu o placar em cobrança de falta aos 15 minutos, num daqueles lances que quebram o ânimo do adversário e, ao mesmo tempo, libertam a seleção que ataca. A partir dali, o Brasil passou a jogar com mais leveza e mais autoridade, acelerando o ritmo até construir a vitória por 4 a 0, um resultado que não foi apenas amplo no placar, mas importante no sentimento, porque consolidou a ideia de que aquela Seleção podia ser ao mesmo tempo objetiva e encantadora.
+                    </p>
+                </div>
+
+                <!-- Jogo 3: Costa Rica -->
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-02/campanha-costarica.jpg" alt="Brasil x Costa Rica">
+                        <p class="legenda">O voleio antológico de Edmílson na goleada por 5 a 2</p>
+                    </figure>
+                    <p>
+                        No dia 13 de junho, em Suwon, veio uma partida que pareceu concentrar tudo o que uma campanha de Copa precisa ter: intensidade, pressão, gols, reação e domínio emocional. A Costa Rica entrou disposta a resistir, mas o Brasil respondeu com um ataque que já começava a parecer inevitável, daqueles que encontram espaços mesmo quando o jogo insiste em apertar. A Seleção venceu por 5 a 2, e o placar, por si só, já diz muito; mas o mais importante foi a sensação de que o time sabia ferir o adversário no momento certo e manter a cabeça no lugar mesmo quando a partida se abria demais. Era o tipo de vitória que alimenta a confiança e faz o torcedor enxergar, pouco a pouco, a distância entre esperança e destino diminuir.
+                    </p>
+                </div>
+
+                <!-- Jogo 4: Bélgica -->
+                <div class="bloco-campanha esquerda revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-02/campanha-belgica.jpg" alt="Brasil x Bélgica">
+                        <p class="legenda">Rivaldo resolve um jogo amarrado nas oitavas</p>
+                    </figure>
+                    <p>
+                        Nas oitavas de final, em 17 de junho, em Kobe, o Brasil entrou em campo diante da Bélgica sabendo que a margem de erro já não existia mais. O adversário foi duro, competitivo e insistente, e por muito tempo o jogo teve a cara de uma armadilha: um confronto em que uma seleção poderia controlar a bola sem necessariamente controlar o drama. A Bélgica pressionou, exigiu concentração e fez o Brasil trabalhar mais do que o placar poderia sugerir, mas a Seleção respondeu com maturidade. No fim, a vitória por 2 a 0 levou o Brasil às quartas e deu ao torneio uma sensação muito clara: aquela equipe não dependia de espetáculo constante para avançar, porque tinha aprendido a sobreviver e a vencer também nos jogos mais travados.
+                    </p>
+                </div>
+
+                <!-- Jogo 5: Inglaterra -->
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-02/campanha-inglaterra.jpg" alt="Ronaldinho contra a Inglaterra">
+                        <p class="legenda">A cobrança de falta inesquecível de Ronaldinho Gaúcho</p>
+                    </figure>
+                    <p>
+                        As quartas de final, disputadas em 21 de junho, em Shizuoka, representaram o momento em que a campanha brasileira finalmente se encontrou com um adversário à altura da sua ambição. A Inglaterra abriu o placar com Michael Owen e obrigou o Brasil a encarar um jogo que tinha tudo para virar sofrimento prolongado, daqueles que testam a alma de uma seleção. Mas a resposta veio com a força de um time que, embora ainda racional em muitos momentos, já começava a transbordar personalidade: Rivaldo empatou, e Ronaldinho Gaúcho virou com uma cobrança que parecia carregar risco, ousadia e fé ao mesmo tempo. O gol de Ronaldinho selou a vitória por 2 a 1, mas também marcou uma virada emocional na Copa, porque mostrou que o Brasil sabia vencer um confronto grande sem perder a coragem.
+                    </p>
+                </div>
+
+                <!-- Jogo 6: Turquia (Semifinal) -->
+                <div class="bloco-campanha esquerda revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-02/campanha-turquia2.jpg" alt="Gol de bico do Ronaldo">
+                        <p class="legenda">O gol de "bico" de Ronaldo que valeu a vaga na Final</p>
+                    </figure>
+                    <p>
+                        A semifinal, em 26 de junho, no Saitama Stadium, recolocou a Turquia no caminho brasileiro, mas agora com um peso completamente diferente: já não havia estreia, nervosismo inicial ou espaço para erro, e sim a sensação de que uma final estava a um passo de distância. O jogo foi duro, amarrado e decidido nos detalhes, como costumam ser as partidas que realmente cobram maturidade. No segundo tempo, Ronaldo apareceu com a frieza dos grandes artilheiros e marcou o gol da vitória por 1 a 0, suficiente para colocar o Brasil de volta à decisão de uma Copa do Mundo e suficiente, também, para fazer crescer a certeza de que aquela caminhada já tinha assumido contornos históricos. Não foi um triunfo exuberante; foi um triunfo adulto, de quem sabia suportar o peso do momento sem se quebrar por dentro.
+                    </p>
+                </div>
+
+                <!-- Jogo 7: Alemanha (Final) -->
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-02/campanha-alemanha.jpg" alt="Ronaldo superando Oliver Kahn na final">
+                        <p class="legenda">O Fenômeno sela o Penta e a sua própria redenção</p>
+                    </figure>
+                    <p>
+                       A final de 30 de junho de 2002, em Yokohama, foi o encontro entre a pressão máxima e a redenção perfeita. O Brasil chegou ao jogo com o país inteiro já entregue ao sonho do penta, mas ainda precisando transformar expectativa em concretude diante de uma Alemanha tradicionalmente resistente e acostumada a finais sem espaço para conforto. Foi então que Ronaldo, figura central daquela campanha, assumiu de vez o destino da Seleção: marcou duas vezes e decidiu a vitória por 2 a 0, convertendo em gol tudo aquilo que o Brasil havia construído desde a estreia. Quando o apito final soou e Cafu, o capitão, ergueu a taça, a imagem não representava apenas um título conquistado; representava o fim de uma espera, a confirmação de uma geração que soube crescer sob pressão e a coroação do primeiro país pentacampeão da história das Copas.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===================== ELENCO ===================== -->
+        <section class="secao-copa">
+            <h2 class="titulo-secao-copa revelar">Os Campeões de 2002</h2>
+
+            <!-- GOLEIROS -->
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Goleiros</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/marcos.jpg" alt="Marcos">
+                        <span class="nome-curto">Marcos</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/marcos.jpg" alt="Marcos">
+                            <p class="nome-card">Marcos</p>
+                            <p>Palmeiras</p>
+                            <p class="feitos">Goleiro titular, o "São Marcos"</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/dida.jpg" alt="Dida">
+                        <span class="nome-curto">Dida</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/dida.jpg" alt="Dida">
+                            <p class="nome-card">Dida</p>
+                            <p>Corinthians</p>
+                            <p class="feitos">Goleiro reserva</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/rogerioceni.jpg" alt="Rogério Ceni">
+                        <span class="nome-curto">Rogério Ceni</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/rogerioceni.jpg" alt="Rogério Ceni">
+                            <p class="nome-card">Rogério Ceni</p>
+                            <p>São Paulo</p>
+                            <p class="feitos">Goleiro reserva</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DEFENSORES -->
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Defensores</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/cafu.jpg" alt="Cafu">
+                        <span class="nome-curto">Cafu (C)</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/cafu.jpg" alt="Cafu">
+                            <p class="nome-card">Cafu</p>
+                            <p>Roma</p>
+                            <p class="feitos">Capitão, "100% Jardim Irene"</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/robertocarlos.jpg" alt="Roberto Carlos">
+                        <span class="nome-curto">Roberto Carlos</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/robertocarlos.jpg" alt="Roberto Carlos">
+                            <p class="nome-card">Roberto Carlos</p>
+                            <p>Real Madrid</p>
+                            <p class="feitos">Lateral titular (1 gol de falta)</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/lucio.jpg" alt="Lúcio">
+                        <span class="nome-curto">Lúcio</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/lucio.jpg" alt="Lúcio">
+                            <p class="nome-card">Lúcio</p>
+                            <p>Bayer Leverkusen</p>
+                            <p class="feitos">Zagueiro central impecável</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/edmilson.jpg" alt="Edmílson">
+                        <span class="nome-curto">Edmílson</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/edmilson.jpg" alt="Edmílson">
+                            <p class="nome-card">Edmílson</p>
+                            <p>Lyon</p>
+                            <p class="feitos">Zagueiro, autor de gol de voleio</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/roquejunior.jpg" alt="Roque Júnior">
+                        <span class="nome-curto">Roque Júnior</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/roquejunior.jpg" alt="Roque Júnior">
+                            <p class="nome-card">Roque Júnior</p>
+                            <p>Milan</p>
+                            <p class="feitos">Zagueiro titular absoluto</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/belletti.jpg" alt="Belletti">
+                        <span class="nome-curto">Belletti</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/belletti.jpg" alt="Belletti">
+                            <p class="nome-card">Belletti</p>
+                            <p>São Paulo</p>
+                            <p class="feitos">Lateral reserva</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MEIO-CAMPISTAS -->
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Meio-Campistas</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/gilbertosilva.jpg" alt="Gilberto Silva">
+                        <span class="nome-curto">Gilberto Silva</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/gilbertosilva.jpg" alt="Gilberto Silva">
+                            <p class="nome-card">Gilberto Silva</p>
+                            <p>Atlético Mineiro</p>
+                            <p class="feitos">Volante, a "parede invisível"</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/kleberson.jpg" alt="Kleberson">
+                        <span class="nome-curto">Kleberson</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/kleberson.jpg" alt="Kleberson">
+                            <p class="nome-card">Kleberson</p>
+                            <p>Atlético Paranaense</p>
+                            <p class="feitos">Motor do time na reta final</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/vampeta.jpg" alt="Vampeta">
+                        <span class="nome-curto">Vampeta</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/vampeta.jpg" alt="Vampeta">
+                            <p class="nome-card">Vampeta</p>
+                            <p>Corinthians</p>
+                            <p class="feitos">Volante, ícone da comemoração</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/kaka.jpg" alt="Kaká">
+                        <span class="nome-curto">Kaká</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/kaka.jpg" alt="Kaká">
+                            <p class="nome-card">Kaká</p>
+                            <p>São Paulo</p>
+                            <p class="feitos">Jovem promessa (20 anos)</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/ricardinho.jpg" alt="Ricardinho">
+                        <span class="nome-curto">Ricardinho</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/ricardinho.jpg" alt="Ricardinho">
+                            <p class="nome-card">Ricardinho</p>
+                            <p>Corinthians</p>
+                            <p class="feitos">Convocado de última hora</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ATACANTES -->
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Atacantes</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/ronaldo.jpg" alt="Ronaldo">
+                        <span class="nome-curto">Ronaldo</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/ronaldo.jpg" alt="Ronaldo">
+                            <p class="nome-card">Ronaldo</p>
+                            <p>Inter de Milão</p>
+                            <p class="feitos">Artilheiro da Copa (8 gols)</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/rivaldo.jpg" alt="Rivaldo">
+                        <span class="nome-curto">Rivaldo</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/rivaldo.jpg" alt="Rivaldo">
+                            <p class="nome-card">Rivaldo</p>
+                            <p>Barcelona</p>
+                            <p class="feitos">Camisa 10 decisivo (5 gols)</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/ronaldinho.jpg" alt="Ronaldinho Gaúcho">
+                        <span class="nome-curto">Ronaldinho G.</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/ronaldinho.jpg" alt="Ronaldinho Gaúcho">
+                            <p class="nome-card">Ronaldinho Gaúcho</p>
+                            <p>Paris Saint-Germain</p>
+                            <p class="feitos">Golaço contra a Inglaterra</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/edilson.jpg" alt="Edílson">
+                        <span class="nome-curto">Edílson</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/edilson.jpg" alt="Edílson">
+                            <p class="nome-card">Edílson</p>
+                            <p>Cruzeiro</p>
+                            <p class="feitos">O "Capetinha", veloz e decisivo</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-02/denilson.jpg" alt="Denílson">
+                        <span class="nome-curto">Denílson</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-02/denilson.jpg" alt="Denílson">
+                            <p class="nome-card">Denílson</p>
+                            <p>Real Betis</p>
+                            <p class="feitos">O Rei das pedaladas na ponta</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== MOSAICO HISTÓRICO ===================== -->
+        <section class="momentos-historicos revelar">
+            <h2>Momentos Inesquecíveis</h2>
+            <div class="mosaico-grid">
+                <article class="mosaico-item destaque">
+                    <img src="videos-imagens-02/cafu-taca.jpg" alt="Cafu erguendo a taça">
+                    <div class="mosaico-legenda">
+                        <h3>100% Jardim Irene</h3>
+                        <p>O Capitão Cafu escreve na camisa e declara seu amor sobre o pedestal da glória.</p>
+                    </div>
+                </article>
+                <article class="mosaico-item">
+                    <img src="videos-imagens-02/ronaldo-cascao.jpg" alt="Corte do Ronaldo Cascão">
+                    <div class="mosaico-legenda"><h3>O Corte Cascão</h3></div>
+                </article>
+                <article class="mosaico-item">
+                    <img src="videos-imagens-02/corta-luz.jpg" alt="Corta luz de Rivaldo">
+                    <div class="mosaico-legenda"><h3>A Magia de Rivaldo</h3></div>
+                </article>
+                <article class="mosaico-item">
+                    <img src="videos-imagens-02/felipao-familia.jpg" alt="A Família Scolari">
+                    <div class="mosaico-legenda"><h3>A Família Scolari</h3></div>
+                </article>
+                <article class="mosaico-item">
+                    <img src="videos-imagens-02/kahn-chao.jpg" alt="Oliver Kahn no chão">
+                    <div class="mosaico-legenda"><h3>O Pesadelo Alemão</h3></div>
+                </article>
+            </div>
+        </section>
+
+       <!-- ===================== TIMELINE — COPA DE 2002 ===================== -->
+<section class="secao-copa">
+    <h2 class="titulo-secao-copa revelar">A Caminhada Até o Título</h2>
+    <div class="timeline-jogos">
+
+        <div class="jogo-linha esquerda revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-02/brasil-turquia1.jpg" alt="Brasil x Turquia 2002">
+                <video src="videos-imagens-02/brasil-turquia1.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Fase de grupos</span>
+                <p class="placar-jogo">Brasil 2 x 1 Turquia</p>
+                <p class="gols-jogo">Gols: Ronaldo, Rivaldo</p>
+            </div>
+        </div>
+
+        <div class="jogo-linha direita revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-02/brasil-china.jpg" alt="Brasil x China 2002">
+                <video src="videos-imagens-02/brasil-china.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Fase de grupos</span>
+                <p class="placar-jogo">Brasil 4 x 0 China</p>
+                <p class="gols-jogo">Gols: Roberto Carlos, Rivaldo, Ronaldinho, Ronaldo</p>
+            </div>
+        </div>
+
+        <div class="jogo-linha esquerda revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-02/brasil-costarica.jpg" alt="Brasil x Costa Rica 2002">
+                <video src="videos-imagens-02/brasil-costarica.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Fase de grupos</span>
+                <p class="placar-jogo">Brasil 5 x 2 Costa Rica</p>
+                <p class="gols-jogo">Gols: Ronaldo (2), Edmílson, Rivaldo, Júnior</p>
+            </div>
+        </div>
+
+        <div class="jogo-linha direita revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-02/brasil-belgica.jpg" alt="Brasil x Bélgica 2002">
+                <video src="videos-imagens-02/brasil-belgica.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Oitavas de final</span>
+                <p class="placar-jogo">Brasil 2 x 0 Bélgica</p>
+                <p class="gols-jogo">Gols: Rivaldo, Ronaldo</p>
+            </div>
+        </div>
+
+        <div class="jogo-linha esquerda revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-02/brasil-inglaterra.jpg" alt="Brasil x Inglaterra 2002">
+                <video src="videos-imagens-02/brasil-inglaterra.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Quartas de final</span>
+                <p class="placar-jogo">Brasil 2 x 1 Inglaterra</p>
+                <p class="gols-jogo">Gols: Rivaldo, Ronaldinho Gaúcho</p>
+            </div>
+        </div>
+
+        <div class="jogo-linha direita revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-02/brasil-turquia2.jpg" alt="Brasil x Turquia 2002">
+                <video src="videos-imagens-02/brasil-turquia2.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Semifinal</span>
+                <p class="placar-jogo">Brasil 1 x 0 Turquia</p>
+                <p class="gols-jogo">Gol: Ronaldo</p>
+            </div>
+        </div>
+
+        <div class="jogo-linha esquerda revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-02/brasil-alemanha.jpg" alt="Final Brasil x Alemanha 2002">
+                <video src="videos-imagens-02/brasil-alemanha.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Final — 30/06/2002</span>
+                <p class="placar-jogo">Brasil 2 x 0 Alemanha</p>
+                <p class="gols-jogo">Gols: Ronaldo (2)</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+        <!-- NAVEGAÇÃO ENTRE COPAS -->
+        <nav class="nav-copas revelar">
+            <a href="copa-1994.html"><span class="rotulo-nav">« Copa anterior</span><span class="ano-nav">1994</span></a>
+            <span class="espaco-nav"></span> <!-- Em 2002 não tem próxima copa (ainda!) -->
+        </nav>
+
+    </main>
+
+    <!-- LIGHTBOX (MODAL) -->
+    <div id="lightbox" class="lightbox-overlay">
+        <span class="lightbox-fechar">&times;</span>
+        <div class="lightbox-conteudo">
+            <img id="lightbox-img" src="" alt="Imagem Ampliada">
+            <div id="lightbox-legenda" class="lightbox-texto"></div>
+        </div>
+    </div>
+
+    <footer>
+        <img src="imagens/iserj.png" alt="logo-iserj" class="logo-iserj">
+        <p>Antônio Carlos | Turma 1107 | Ferramentas para Web | ISERJ 2026</p>
+    </footer>
+
+    <!-- SEU NOVO ARQUIVO DE SCRIPTS -->
+    <script src="copas.js"></script>
+</body>
+</html>

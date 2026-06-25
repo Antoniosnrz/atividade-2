@@ -1,0 +1,197 @@
+
+
+.momento-historico {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding: 20px;
+    color: white;
+}
+.fundacao {
+    flex-direction: row;
+}
+
+.mundiais {
+    flex-direction: column;
+}
+.momento-historico img {
+    width: 700px;
+    border-radius: 8px;
+}
+.momento-historico h3 {
+    color: yellow;
+    margin-bottom: 10px;
+    font-size: 24px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+.momento-historico .texto {
+    flex: 1;
+    
+}
+
+.momento-historico .img {
+    flex: 1;
+    width: 100%;
+    border-radius: 8px;
+    
+    border: 2px solid yellow;
+}
+
+.momento-historico p {
+    color: yellow;
+    line-height: 1.6;
+}
+.copas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    width: 60%;
+    margin: 0 auto;
+}
+
+.copa {
+    transition: transform 0.3s;
+    transform: rotate(-1deg);
+    cursor: pointer;
+    animation: fadeInUp 0.5s ease forwards;
+    opacity: 0;
+}
+
+.copa:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.copa:hover {
+    transform: rotate(0deg) scale(1.05);
+    z-index: 1;
+}
+
+.copa:nth-child(1) { animation-delay: 0.1s; }
+.copa:nth-child(2) { animation-delay: 0.2s; }
+.copa:nth-child(3) { animation-delay: 0.3s; }
+.copa:nth-child(4) { animation-delay: 0.4s; }
+.copa:nth-child(5) { animation-delay: 0.5s; }
+
+.copas h3 {
+    color: yellow;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.copa:last-child {
+    grid-column: 1 / -1;
+}
+.copa img {
+    width: 100%;
+    border-radius: 8px;
+    height: 250px;
+    border: 2px solid yellow;
+}
+.copa span {
+    display: block;
+    text-align: center;
+    color: yellow;
+    font-weight: bold;
+    margin-top: 5px;
+}
+.copa {
+    position: relative;
+    text-decoration: none;
+}
+
+.copa video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 250px;
+    border-radius: 8px;
+    opacity: 0;
+    transition: opacity 0.5s;
+    border: 2px solid yellow;
+    object-fit: cover;
+}
+
+.copa:hover video {
+    opacity: 1;
+}
+
+.copa:hover img {
+    opacity: 0;
+    transition: opacity 0.5s;
+}
+
+.tabela-jogos {
+    width: 100%;
+    border-collapse: collapse;
+    color: yellow;
+}
+
+.tabela-jogos th, .tabela-jogos td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(43, 255, 0, 0.3);
+    text-align: center;
+}
+.tabela-jogos th:nth-child(1),
+.tabela-jogos td:nth-child(1) {
+    width: 60%;
+}
+
+.tabela-jogos th:nth-child(2),
+.tabela-jogos td:nth-child(2) {
+    width: 20%;
+}
+
+.tabela-jogos th:nth-child(3),
+.tabela-jogos td:nth-child(3) {
+    width: 20%;
+}
+
+.tabela-jogos th {
+    background-color: rgba(0,0,0,0.3);
+}
+.titulo-secao, .jogos h2 {
+    color: yellow;
+    text-align: center;
+    letter-spacing: 2px;
+    margin: 30px 0 15px;
+}
+.jogos {
+    width: 60%;
+    margin: 0 auto;
+    padding: 20px;
+    text-transform: capitalize;
+}
+.escudo {
+    width: 30px;
+    vertical-align: middle;
+    margin: 0 5px;
+}
+
+.times {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.times span {
+    color: white;
+    min-width: 80px;
+    text-align: center;
+}
+
+
+.times strong {
+    color: yellow;
+}
+
+.titulo-secao {
+    color: yellow;
+    text-align: center;
+    letter-spacing: 2px;
+    margin: 30px 0 15px;
+    text-transform: uppercase;
+    font-size: 28px;
+}

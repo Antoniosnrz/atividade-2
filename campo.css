@@ -1,0 +1,210 @@
+
+
+.campo-by {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+h1 {
+  color: var(--cor-primaria);
+  font-size: 32px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.subtitulo {
+  color: var(--cor-primaria);
+  font-size: 24px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0px 4px 8px rgba(251, 255, 0, 0.4);
+}
+
+.campo {
+  width: 800px;
+  height: 500px;
+  border: 4px solid var(--cor-branco);
+  position: relative;
+  background-image: repeating-linear-gradient(
+    to right,
+    var(--cor-fundo-campo),
+    var(--cor-fundo-campo) 50px,
+    var(--cor-fundo-campo-escuro) 50px,
+    var(--cor-fundo-campo-escuro) 100px
+  );
+  box-shadow:
+    0px 20px 40px var(--cor-sombra-escura),
+    inset 0px 0px 30px var(--cor-sombra-media);
+  border-radius: 8px;
+}
+
+.linha-meio {
+  width: 4px;
+  height: 500px;
+  background-color: var(--cor-branco);
+  position: absolute;
+  left: 398px;
+}
+
+.circulo-meio {
+  width: 150px;
+  height: 150px;
+  border: 4px solid var(--cor-branco);
+  border-radius: 50%;
+  position: absolute;
+  left: 321px;
+  top: 171px;
+}
+
+.circulo-saida {
+  width: 10px;
+  height: 10px;
+  background-color: var(--cor-branco);
+  border-radius: 50%;
+  position: absolute;
+  left: 395px;
+  top: 245px;
+}
+
+.area-esquerda {
+  width: 150px;
+  height: 250px;
+  border: 4px solid var(--cor-branco);
+  position: absolute;
+  left: 0px;
+  top: 121px;
+}
+
+.area-direita {
+  width: 150px;
+  height: 250px;
+  border: 4px solid var(--cor-branco);
+  position: absolute;
+  right: 0px;
+  top: 121px;
+}
+
+.pequena-area-esquerda {
+  width: 60px;
+  height: 130px;
+  border: 4px solid var(--cor-branco);
+  position: absolute;
+  left: 0px;
+  top: 181px;
+}
+
+.pequena-area-direita {
+  width: 60px;
+  height: 130px;
+  border: 4px solid var(--cor-branco);
+  position: absolute;
+  right: 0px;
+  top: 181px;
+}
+
+.ponto-penalti-esquerda {
+  width: 10px;
+  height: 10px;
+  background-color: var(--cor-branco);
+  border-radius: 50%;
+  position: absolute;
+  left: 110px;
+  top: 245px;
+}
+
+.ponto-penalti-direita {
+  width: 10px;
+  height: 10px;
+  background-color: var(--cor-branco);
+  border-radius: 50%;
+  position: absolute;
+  right: 110px;
+  top: 245px;
+}
+
+.gol-esquerdo {
+  width: 20px;
+  height: 80px;
+  border: 4px solid var(--cor-branco);
+  background-color: var(--cor-gol);
+  position: absolute;
+  left: -24px;
+  top: 210px;
+}
+
+.gol-direito {
+  width: 20px;
+  height: 80px;
+  border: 4px solid var(--cor-branco);
+  background-color: var(--cor-gol);
+  position: absolute;
+  right: -24px;
+  top: 210px;
+}
+
+.jogador {
+  width: 80px;
+  position: absolute;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.5s;
+}
+
+.jogador img {
+  width: 80px;
+}
+
+.jogador span.numero {
+  position: absolute;
+  right: 45px;
+  top: 18px;
+  color: var(--cor-secundaria);
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.jogador:hover {
+  transform: scale(1.5);
+}
+
+.card {
+  display: none;
+  position: absolute;
+  bottom: 40px;
+  left: 50px;
+  background-color: var(--cor-primaria);
+  border-radius: 10px;
+  padding: 10px;
+  width: 100px;
+  text-align: center;
+  box-shadow: 0px 4px 8px var(--cor-sombra-media);
+  z-index: 10;
+}
+
+.card img.foto-jogador {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 5px;
+  object-fit: cover;
+}
+
+.card p {
+  margin: 3px 0;
+  font-size: 11px;
+  color: var(--cor-texto-card);
+}
+
+.card p.nome {
+  font-weight: bold;
+  font-size: 12px;
+  color: var(--cor-texto-card-escuro);
+}
+
+.jogador:hover .card {
+  display: block;
+}

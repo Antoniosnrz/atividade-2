@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+    <head>
+
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Home</title>
+         <link rel="stylesheet" href="style.css">
+         <link rel="stylesheet" href="home.css">
+
+    </head>
+
+    <body>
+
+        <!-- ===================== BARRA DE PROGRESSO ===================== -->
+         <div class="barra-progresso" id="barra-progresso"></div>
+
+         <header>
+
+             <h1>Continuação da segunda atividade!</h1>
+             <p>Bem-vindo ao portal não-oficial da escalação da seleção brasileira!</p>
+        
+         </header>
+
+         <main> 
+
+             <nav>
+
+                 <ul class="menu-navegacao">
+                     <li><a href="index.html">Home</a></li>
+                     <li><a href="sobre.html">Sobre</a></li>
+                     <li><a href="campo.html">Seleção</a></li>
+                 </ul>
+             </nav>
+
+             <section class="cards-acesso">
+
+                 <a href="sobre.html" class="card-acesso">
+                     <img src="imagens/brasil-26.jpg" alt="sobre a seleção">
+                     <h3>Sobre a Seleção</h3>
+                     <p>Veja um resumo da história e os próximos jogos do Brasil.</p>
+                 </a>
+
+                 <a href="campo.html" class="card-acesso">
+                     <img src="imagens/campo.jpg" alt="escalação">
+                     <h3>Ver Escalação</h3>
+                     <p>Veja o time montado por mim para a Copa do Mundo 2026 e passe o mouse nos jogadores.</p>
+                 </a>
+
+             </section>
+
+         </main>
+
+         <footer>
+             
+             <a href="https://www.iserj.edu.br" target="_blank" rel="noopener noreferrer"><img src="imagens/iserj.png" alt="logo-iserj" class="logo-iserj"></a>
+             
+             <p>Antônio Carlos | Turma 1107 | Ferramentas para Web | ISERJ 2026</p>
+
+         </footer>
+   
+         <script src="copas.js"></script>
+         
+    </body>
+</html>

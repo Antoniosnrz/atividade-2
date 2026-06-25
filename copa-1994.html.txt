@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copa de 1994 - O Tetracampeonato</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="copas.css">
+</head>
+<body>
+
+    <!-- ===================== BARRA DE PROGRESSO ===================== -->
+    <div class="barra-progresso" id="barra-progresso"></div>
+
+    <header>
+        <h1>Continuação da segunda atividade!</h1>
+        <p>O Fim de um Jejum de 24 Anos</p>
+    </header>
+
+    <nav>
+        <ul class="menu-navegacao">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="campo.html">Seleção</a></li>
+        </ul>
+    </nav>
+
+    <main class="copa-pagina">
+
+        <section class="capa-copa">
+            <p class="ano">1994</p>
+            <p class="titulo-resultado">Brasil 0 (3) x (2) 0 Itália | O Grito de "É Tetra!" preso na garganta</p>
+            <img class="foto-capa revelar" src="videos-imagens-94/brasil-1994.jpg" alt="Seleção brasileira em 1994">
+            <div class="resumo revelar">
+                <p>
+                    A redenção de um gigante, o brilho de Romário e Bebeto e a solidez pragmática de Parreira marcaram a Copa de 1994. Nos Estados Unidos, o Brasil apresentou um futebol equilibrado e resiliente, quebrou um jejum de 24 anos ao vencer a Itália nos pênaltis na grande decisão e conquistou o tetracampeonato mundial, eternizando aquela equipe como um exemplo máximo de superação e união. Foi ali que a Seleção transformou a imensa pressão em consagração e escreveu um dos capítulos mais dramáticos e heroicos do futebol brasileiro.
+                </p>
+            </div>
+        </section>
+
+        <div class="ficha-rapida revelar">
+            <div class="item"><span class="rotulo">Sede</span><span class="valor">Estados Unidos</span></div>
+            <div class="item"><span class="rotulo">Técnico</span><span class="valor">Carlos A. Parreira</span></div>
+            <div class="item"><span class="rotulo">Capitão</span><span class="valor">Dunga</span></div>
+            <div class="item"><span class="rotulo">Final</span><span class="valor">17/07/1994</span></div>
+        </div>
+
+        <!-- ===================== CAMPANHA ===================== -->
+        <section class="secao-copa">
+            <h2 class="titulo-secao-copa revelar">A Campanha</h2>
+            <div class="texto-campanha">
+
+                <p class="abertura revelar">
+                    Se em 1970 o Brasil encantou o mundo com a seleção mais admirada da história, a Copa do Mundo de 1994 começou carregada por um sentimento muito diferente: a necessidade de voltar a vencer. Haviam se passado vinte e quatro anos desde o tricampeonato no México, e uma geração inteira de brasileiros cresceu ouvindo histórias sobre Pelé, Jairzinho e Carlos Alberto sem jamais testemunhar um título mundial. As eliminações dolorosas de 1982, 1986 e 1990 transformaram a esperança em ansiedade, e a pressão sobre a equipe comandada por Carlos Alberto Parreira era imensa. Nos Estados Unidos, sob um calor sufocante e diante de estádios lotados, o Brasil iniciou uma caminhada marcada menos pelo espetáculo e mais pela determinação. Liderada pelo capitão Dunga e impulsionada pela genialidade de Romário e Bebeto, a Seleção carregava não apenas o sonho do tetracampeonato, mas também a missão de devolver ao país uma glória que parecia distante havia tempo demais.
+                </p>
+
+                <!-- Jogo 1: Rússia -->
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-94/campanha-russia.jpeg" alt="Brasil x Rússia">
+                        <p class="legenda">Gol de Rómario na estreia da Seleção</p>
+                    </figure>
+                    <p>
+                        A estreia do Brasil na Copa de 1994 aconteceu no dia 20 de junho, no Stanford Stadium, em Stanford, Califórnia, e já nasceu com aquele peso de quem carregava duas décadas de espera e uma nação inteira sufocada pela saudade de um título mundial. Diante da Rússia, a Seleção entrou em campo com a sobriedade de quem sabia que não bastava jogar bem: era preciso vencer com personalidade para começar a quebrar o feitiço que rondava o país desde 1970. Romário apareceu com a frieza dos grandes momentos e abriu o placar aos 26 minutos, dando ao Brasil a sensação de que a caminhada podia, enfim, ser guiada pela luz de um novo protagonista; depois, Raí ampliou de pênalti e selou a vitória por 2 a 0, num começo que não encantava pelo excesso, mas emocionava pela firmeza, pela segurança e pela promessa silenciosa de que aquela Seleção tinha chegado aos Estados Unidos para devolver ao povo brasileiro a esperança de voltar ao topo do mundo.
+                    </p>
+                </div>
+
+                <!-- Jogo 2: Camarões -->
+                <div class="bloco-campanha esquerda revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-94/campanha-camaroes.jpg" alt="Brasil x Camarões">
+                        <p class="legenda">Romário novamente implacável</p>
+                    </figure>
+                    <p>
+                        Depois da estreia firme, o Brasil voltou a Stanford no dia 24 de junho de 1994 para enfrentar Camarões em um jogo que já podia consolidar a confiança de uma seleção ainda cercada de dúvidas fora de campo, mas cada vez mais segura dentro dele. O adversário africano tentava impor velocidade e coragem, mas a equipe de Parreira mostrava maturidade, controle e uma frieza que ia crescendo a cada minuto. Aos 39 do primeiro tempo, Romário recebeu de Dunga e abriu o placar com a precisão dos jogadores que parecem sempre chegar antes da história; na segunda etapa, após a expulsão de Rigobert Song, o Brasil ganhou ainda mais espaço e transformou a partida em demonstração de força: Márcio Santos fez o segundo e Bebeto fechou o 3 a 0, num triunfo que não apenas encaminhava a classificação, mas também alimentava a sensação de que aquela Seleção começava a encontrar seu destino em silêncio, sem alarde, porém com cada vez mais autoridade.
+                    </p>
+                </div>
+
+                <!-- Jogo 3: Suécia (Grupo) -->
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-94/campanha-suecia1.jpg" alt="Brasil x Suécia">
+                        <p class="legenda">Raí em disputa aérea na área adversária</p>
+                    </figure>
+                    <p>
+                        O último jogo da fase de grupos, em 28 de junho de 1994, no Pontiac Silverdome, em Detroit, trouxe ao Brasil um desafio diferente: não era mais a necessidade de provar que podia vencer, mas a obrigação de sustentar a liderança e mostrar que aquela caminhada tinha equilíbrio emocional para chegar longe. Diante da Suécia, o time entrou em campo com a serenidade de quem já havia construído a classificação, mas sem jamais perder a concentração, porque uma Copa do Mundo também se vence nos detalhes mais silenciosos. A Suécia abriu o placar com Kennet Andersson, aos 29 minutos, e por alguns instantes o jogo assumiu o peso de um teste de maturidade; o Brasil, porém, respondeu logo no início do segundo tempo, quando Romário apareceu aos 47 minutos para empatar e devolver à Seleção a sensação de controle. O 1 a 1 não teve o brilho de uma goleada, mas carregou algo valioso naquela campanha: a certeza de que o Brasil sabia sofrer, reagir e seguir adiante sem perder a sua confiança. Com o empate, a Seleção fechou a primeira fase na liderança do grupo, com 7 pontos, e seguiu para o mata-mata com a emoção já crescendo em silêncio, como uma chama que ainda estava longe do auge, mas claramente pronta para incendiar o torneio.
+                    </p>
+                </div>
+
+                <!-- Jogo 4: EUA -->
+                <div class="bloco-campanha esquerda revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-94/campanha-eua.jpeg" alt="Brasil x EUA">
+                        <p class="legenda">Romário e Bebeto, A dupla que uniu o Brasil</p>
+                    </figure>
+                    <p>
+                        As oitavas de final levaram o Brasil a Palo Alto, no dia 4 de julho de 1994, justamente no feriado da Independência dos Estados Unidos. O cenário parecia construído para favorecer os donos da casa: mais de oitenta mil torcedores transformaram o Stanford Stadium em um mar vermelho, branco e azul, empurrando a seleção norte-americana em busca de uma das maiores zebras da história das Copas. Para o Brasil, porém, o desafio era muito maior do que enfrentar um adversário tecnicamente inferior. Era o primeiro jogo de mata-mata, o momento em que qualquer erro poderia apagar tudo o que havia sido construído até ali. E a tensão aumentou ainda mais quando, aos 43 minutos do primeiro tempo, Leonardo foi expulso após atingir Tab Ramos em uma disputa de bola. De repente, a Seleção teria de jogar toda a segunda etapa com um homem a menos, sob um calor sufocante e diante de uma torcida amplamente contrária. Foi nesse ambiente de pressão que aquele grupo começou a revelar sua verdadeira força. Dunga multiplicava-se pelo meio-campo, Mauro Silva protegia cada espaço do gramado e a defesa resistia às investidas americanas enquanto o relógio parecia avançar mais devagar a cada minuto. Então, aos 27 minutos do segundo tempo, surgiu o lance que mudou a história da partida: Romário recebeu pela esquerda e encontrou Bebeto infiltrando pelo centro. O camisa 7 finalizou com precisão e fez o gol que explodiu de alívio milhões de brasileiros espalhados pelo mundo. Os minutos finais foram de sofrimento, resistência e entrega absoluta, mas o apito final confirmou a vitória por 1 a 0. Talvez não tenha sido a atuação mais brilhante daquela Seleção, mas foi uma das mais importantes. Pela primeira vez na Copa, o Brasil precisou vencer na adversidade, lutar contra o cansaço, a inferioridade numérica e a pressão das arquibancadas. E venceu. Quando os jogadores deixaram o gramado naquela tarde quente da Califórnia, já não pareciam apenas candidatos ao título. Pareciam uma equipe que começava a acreditar que o tetracampeonato era possível.
+                    </p>
+                </div>
+
+                <!-- Jogo 5: Holanda -->
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-94/campanha-holanda.jpeg" alt="Brasil x Holanda">
+                        <p class="legenda">Romário marcando em jogo mais emocionante do torneio</p>
+                    </figure>
+                    <p>
+                        As quartas de final reservaram ao Brasil um confronto que parecia reunir tudo o que uma Copa do Mundo tem de mais emocionante. No dia 9 de julho de 1994, em Dallas, a Seleção encontrou a talentosa Holanda, dona de uma das gerações mais respeitadas do futebol europeu. O calor era sufocante, a tensão tomava conta das arquibancadas e a sensação era de que, pela primeira vez naquele torneio, o Brasil pisaria em um terreno onde apenas jogar bem não seria suficiente. Era preciso demonstrar personalidade. Durante boa parte da partida, a equipe de Parreira fez justamente isso. Com um futebol objetivo e extremamente eficiente, o Brasil abriu vantagem logo no início do segundo tempo. Primeiro, Romário apareceu onde os grandes atacantes sempre aparecem, aproveitando uma bola dentro da área para marcar. Poucos minutos depois, Bebeto ampliou após uma bela jogada coletiva e colocou a Seleção em uma posição aparentemente confortável. Pela primeira vez na Copa, o sonho do tetracampeonato parecia tão próximo que quase podia ser tocado. Mas as Copas do Mundo raramente permitem tranquilidade. A Holanda reagiu com orgulho e qualidade. Bergkamp diminuiu, Winter empatou e, de repente, toda a confiança construída ao longo da partida transformou-se em apreensão. O Brasil via uma vantagem de dois gols desaparecer diante de seus olhos, enquanto o fantasma das eliminações passadas parecia rondar novamente a Seleção. Foi então que surgiu um dos momentos mais marcantes daquela campanha. Aos 36 minutos do segundo tempo, o Brasil ganhou uma falta pela direita. Branco, criticado durante parte do torneio e conhecido pela potência de seu chute, posicionou-se diante da bola. O estádio inteiro parecia prender a respiração. Quando a cobrança saiu, a bola atravessou a barreira, enganou o goleiro e morreu no fundo das redes. O gol explodiu como um grito acumulado de esperança e alívio. Os minutos finais foram dramáticos, com a Holanda pressionando até o último instante, mas o Brasil resistiu. Quando o árbitro encerrou a partida, o placar mostrava 3 a 2, mas o significado era muito maior do que uma simples classificação. Aquela foi a primeira vez em que a Seleção precisou olhar o abismo de frente e encontrou forças para seguir adiante. O tetracampeonato deixava de ser um sonho distante e começava a parecer um destino possível.
+                    </p>
+                </div>
+
+                <!-- Jogo 6: Suécia (Semi) -->
+                <div class="bloco-campanha esquerda revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-94/campanha-suecia2.jpg" alt="Brasil x Suécia na semi">
+                        <p class="legenda">Romário decisivo, Marca golaço da vitória</p>
+                    </figure>
+                    <p>
+                        A semifinal da Copa do Mundo de 1994 não tinha o peso histórico de um Brasil x Itália nem o drama de um reencontro com o Uruguai, mas carregava algo igualmente poderoso: a proximidade do sonho. No dia 13 de julho, em Pasadena, a Seleção entrou em campo contra a Suécia sabendo que apenas noventa minutos a separavam da primeira final de Copa do Mundo em vinte e quatro anos. A ansiedade era inevitável. Do outro lado estava uma equipe sueca extremamente organizada, física e disciplinada, que já havia complicado o Brasil na fase de grupos e chegava embalada por uma campanha surpreendente. O jogo começou travado, intenso e carregado de tensão. Cada dividida parecia valer mais do que uma simples posse de bola; valia um lugar na história. 
+                        Com o passar dos minutos, o nervosismo aumentava. As chances surgiam, mas desapareciam na mesma velocidade, enquanto o relógio se transformava no principal adversário brasileiro. Pela primeira vez naquela Copa, a possibilidade da prorrogação começava a rondar a cabeça dos torcedores. Então, quando a apreensão ameaçava dominar o ambiente, surgiu o homem que carregava as esperanças de um país inteiro. Aos 35 minutos do segundo tempo, Jorginho avançou pela direita e cruzou para a área. Romário, cercado por defensores muito mais altos, antecipou-se a todos e cabeceou para o fundo das redes. O gol foi uma explosão de alívio, emoção e esperança acumulada durante quase um quarto de século. Os minutos finais pareceram intermináveis. A Suécia pressionou, lançou bolas na área e tentou encontrar um último golpe, mas o Brasil resistiu com a mesma determinação que havia marcado toda a sua campanha. Quando o árbitro encerrou a partida, o placar mostrava apenas 1 a 0, mas para milhões de brasileiros significava muito mais. Depois de vinte e quatro anos de espera, a Seleção estava novamente em uma final de Copa do Mundo. Faltava apenas um passo. O mais difícil. O mais pesado. O passo que separa os grandes campeões das lendas eternas.
+                    </p>
+                </div>
+
+                <!-- Jogo 7: Itália (Final) -->
+                <div class="bloco-campanha direita revelar">
+                    <figure class="foto-campanha">
+                        <img src="videos-imagens-94/campanha-italia.jpeg" alt="Brasil x Itália Final">
+                        <p class="legenda">Taffarel ao lado de Baggio após perda de pênalti</p>
+                    </figure>
+                    <p>
+                        A grande final da Copa do Mundo de 1994, disputada em 17 de julho, no Rose Bowl, em Pasadena, foi o tipo de partida que não se mede apenas por gols, mas por nervos, resistência e destino. De um lado estava o Brasil, depois de vinte e quatro anos de espera, carregando nas costas a ansiedade de um país inteiro que havia aprendido a sofrer por aquela taça. Do outro, a Itália, acostumada a finais dramáticas e dona de uma tradição que transformava qualquer jogo em teste de sobrevivência. E foi exatamente isso que a decisão se tornou: uma batalha de paciência, de cautela e de medo de errar, em que cada passe parecia pesar toneladas e cada espaço no campo precisava ser conquistado como se fosse território sagrado. O Brasil tentou impor sua organização, sua disciplina e a coragem silenciosa que havia marcado toda a campanha, mas a Itália também sabia sobreviver, fechando os caminhos e empurrando a decisão para um território onde ninguém queria chegar. O 0 a 0 no tempo normal e na prorrogação trouxe ao estádio uma tensão quase insuportável, como se o mundo inteiro estivesse preso entre a esperança e o desespero. A final então foi para os pênaltis, e naquele instante a história parecia caber em poucos metros de distância entre a bola e a rede. Cada cobrança carregava o peso de gerações inteiras; cada silêncio após o chute parecia ecoar pelo país. Até que chegou o momento decisivo, o momento em que o sonho brasileiro deixou de ser promessa e se tornou conquista: Roberto Baggio isolou sua cobrança por cima do gol, e o Brasil explodiu em alívio. A espera terminou ali. O tetracampeonato veio não com o brilho fácil de um espetáculo, mas com a grandeza rara de uma equipe que soube suportar a pressão mais extrema e vencer quando tudo parecia prestes a escapar. Quando os jogadores ergueram a taça no Rose Bowl, não era apenas um título que voltava para casa; era uma nação inteira finalmente libertada de um silêncio que durava desde 1970.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+       <!-- ===================== ELENCO — COPA DE 1994 ===================== -->
+        <section class="secao-copa">
+            <h2 class="titulo-secao-copa revelar">Os Campeões de 1994</h2>
+
+            <!-- GOLEIROS -->
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Goleiros</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/taffarel.jpg" alt="Taffarel">
+                        <span class="nome-curto">Taffarel</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/taffarel.jpg" alt="Taffarel">
+                            <p class="nome-card">Cláudio Taffarel</p>
+                            <p>Reggiana</p>
+                            <p class="feitos">Goleiro titular, herói na final</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/zetti.jpeg" alt="Zetti">
+                        <span class="nome-curto">Zetti</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/zetti.jpeg" alt="Zetti">
+                            <p class="nome-card">Zetti</p>
+                            <p>São Paulo</p>
+                            <p class="feitos">Goleiro reserva</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DEFENSORES -->
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Defensores</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/jorginho.jpg" alt="Jorginho">
+                        <span class="nome-curto">Jorginho</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/jorginho.jpg" alt="Jorginho">
+                            <p class="nome-card">Jorginho</p>
+                            <p>Bayern de Munique</p>
+                            <p class="feitos">Lateral-direito titular</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/branco.jpg" alt="Branco">
+                        <span class="nome-curto">Branco</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/branco.jpg" alt="Branco">
+                            <p class="nome-card">Branco</p>
+                            <p>Fluminense</p>
+                            <p class="feitos">Gol de falta salvador</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/aldair.jpg" alt="Aldair">
+                        <span class="nome-curto">Aldair</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/aldair.jpg" alt="Aldair">
+                            <p class="nome-card">Aldair</p>
+                            <p>Roma</p>
+                            <p class="feitos">Zagueiro central impecável</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/marcio-santos.jpeg" alt="Márcio Santos">
+                        <span class="nome-curto">Márcio Santos</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/marcio-santos.jpeg" alt="Márcio Santos">
+                            <p class="nome-card">Márcio Santos</p>
+                            <p>Bordeaux</p>
+                            <p class="feitos">Zagueiro artilheiro (1 gol)</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/cafu.jpeg" alt="Cafu">
+                        <span class="nome-curto">Cafu</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/cafu.jpeg" alt="Cafu">
+                            <p class="nome-card">Cafu</p>
+                            <p>São Paulo</p>
+                            <p class="feitos">Entrou na final e brilhou</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/leonardo.jpeg" alt="Leonardo">
+                        <span class="nome-curto">Leonardo</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/leonardo.jpeg" alt="Leonardo">
+                            <p class="nome-card">Leonardo</p>
+                            <p>Kashima Antlers</p>
+                            <p class="feitos">Lateral titular na 1ª fase</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MEIO-CAMPISTAS -->
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Meio-Campistas</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/dunga.jpeg" alt="Dunga">
+                        <span class="nome-curto">Dunga (C)</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/dunga.jpeg" alt="Dunga">
+                            <p class="nome-card">Dunga</p>
+                            <p>Stuttgart</p>
+                            <p class="feitos">Capitão, ergueu a taça</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/maurosilva.jpeg" alt="Mauro Silva">
+                        <span class="nome-curto">Mauro Silva</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/maurosilva.jpeg" alt="Mauro Silva">
+                            <p class="nome-card">Mauro Silva</p>
+                            <p>Deportivo La Coruña</p>
+                            <p class="feitos">Volante absoluto</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/mazinho.jpeg" alt="Mazinho">
+                        <span class="nome-curto">Mazinho</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/mazinho.jpeg" alt="Mazinho">
+                            <p class="nome-card">Mazinho</p>
+                            <p>Palmeiras</p>
+                            <p class="feitos">Titular absoluto no mata-mata</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/zinho.jpg" alt="Zinho">
+                        <span class="nome-curto">Zinho</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/zinho.jpg" alt="Zinho">
+                            <p class="nome-card">Zinho</p>
+                            <p>Palmeiras</p>
+                            <p class="feitos">Cadenciou o jogo (Enceradeira)</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/rai.jpg" alt="Raí">
+                        <span class="nome-curto">Raí</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/rai.jpg" alt="Raí">
+                            <p class="nome-card">Raí</p>
+                            <p>Paris Saint-Germain</p>
+                            <p class="feitos">Camisa 10 (1 gol)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ATACANTES -->
+            <div class="grupo-posicao revelar">
+                <h3 class="titulo-posicao">Atacantes</h3>
+                <div class="elenco-grid">
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/romario.jpg" alt="Romário">
+                        <span class="nome-curto">Romário</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/romario.jpg" alt="Romário">
+                            <p class="nome-card">Romário</p>
+                            <p>Barcelona</p>
+                            <p class="feitos">Craque da Copa (5 gols)</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/bebeto.jpg" alt="Bebeto">
+                        <span class="nome-curto">Bebeto</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/bebeto.jpg" alt="Bebeto">
+                            <p class="nome-card">Bebeto</p>
+                            <p>Deportivo La Coruña</p>
+                            <p class="feitos">Dupla de ataque genial (3 gols)</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/viola.jpeg" alt="Viola">
+                        <span class="nome-curto">Viola</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/viola.jpeg" alt="Viola">
+                            <p class="nome-card">Viola</p>
+                            <p>Corinthians</p>
+                            <p class="feitos">Incendiou o jogo na final</p>
+                        </div>
+                    </div>
+                    <div class="jogador-quadro">
+                        <img class="foto-quadro" src="videos-imagens-94/ronaldo.jpeg" alt="Ronaldo">
+                        <span class="nome-curto">Ronaldo</span>
+                        <div class="card-jogador">
+                            <img class="foto-jogador-card" src="videos-imagens-94/ronaldo.jpeg" alt="Ronaldo">
+                            <p class="nome-card">Ronaldo</p>
+                            <p>Cruzeiro</p>
+                            <p class="feitos">Fenômeno de 17 anos no banco</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== MOSAICO HISTÓRICO ===================== -->
+        <section class="momentos-historicos revelar">
+            <h2>Momentos Inesquecíveis</h2>
+            <div class="mosaico-grid">
+                <article class="mosaico-item destaque">
+                    <img src="videos-imagens-94/momentos-senna.jpg" alt="Elenco após final em homenagem a senna">
+                    <div class="mosaico-legenda">
+                        <h3>Hoemenagem ao Rei!</h3>
+                        <p>Elenco presta homenagem a Senna após final</p>
+                    </div>
+                </article>
+                <article class="mosaico-item">
+                    <img src="videos-imagens-94/momento-bebeto.jpg" alt="Bebeto embalando neném">
+                    <div class="mosaico-legenda"><h3>A Dança do Bebê</h3></div>
+                </article>
+                <article class="mosaico-item">
+                    <img src="videos-imagens-94/momento-romario.jpg" alt="Romário beijando a taça">
+                    <div class="mosaico-legenda"><h3>O Beijo do Gênio</h3></div>
+                </article>
+                <article class="mosaico-item">
+                    <img src="videos-imagens-94/momentos-galvao.jpg" alt="Taffarel comemorando">
+                    <div class="mosaico-legenda"><h3>É tetra! É tetra!</h3></div>
+                </article>
+                <article class="mosaico-item">
+                    <img src="videos-imagens-94/momento-branco.jpg" alt="Gol de falta do Branco">
+                    <div class="mosaico-legenda"><h3>O Tiro Salvação</h3></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===================== TIMELINE — COPA DE 1994 ===================== -->
+<section class="secao-copa">
+    <h2 class="titulo-secao-copa revelar">A Caminhada Até o Título</h2>
+    <div class="timeline-jogos">
+
+        <div class="jogo-linha esquerda revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-94/tempo-russia.jpeg" alt="Brasil x Rússia 1994">
+                <video src="videos-imagens-94/tempo-russia.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Fase de grupos</span>
+                <p class="placar-jogo">Brasil 2 x 0 Rússia</p>
+                <p class="gols-jogo">Gols: Romário, Raí</p>
+            </div>
+        </div>
+
+        <div class="jogo-linha direita revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-94/tempo-camaroes.jpeg" alt="Brasil x Camarões 1994">
+                <video src="videos-imagens-94/tempo-camaroes.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Fase de grupos</span>
+                <p class="placar-jogo">Brasil 3 x 0 Camarões</p>
+                <p class="gols-jogo">Gols: Romário, Márcio Santos, Bebeto</p>
+            </div>
+        </div>
+
+        <div class="jogo-linha esquerda revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-94/tempo-suecia1.jpeg" alt="Brasil x Suécia 1994">
+                <video src="videos-imagens-94/tempo-suecia.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Fase de grupos</span>
+                <p class="placar-jogo">Brasil 1 x 1 Suécia</p>
+                <p class="gols-jogo">Gol: Romário</p>
+            </div>
+        </div>
+
+        <div class="jogo-linha direita revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-94/tempo-eua.jpg" alt="Brasil x Estados Unidos 1994">
+                <video src="videos-imagens-94/tempo-eua.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Oitavas de final</span>
+                <p class="placar-jogo">Brasil 1 x 0 Estados Unidos</p>
+                <p class="gols-jogo">Gol: Bebeto</p>
+            </div>
+        </div>
+
+        <div class="jogo-linha esquerda revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-94/tempo-holanda.jpeg" alt="Brasil x Holanda 1994">
+                <video src="videos-imagens-94/tempo-holanda.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Quartas de final</span>
+                <p class="placar-jogo">Brasil 3 x 2 Holanda</p>
+                <p class="gols-jogo">Gols: Romário, Bebeto, Branco</p>
+            </div>
+        </div>
+
+        <div class="jogo-linha direita revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-94/tempo-suecia2.jpeg" alt="Brasil x Suécia 1994">
+                <video src="videos-imagens-94/tempo-suecia2.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Semifinal</span>
+                <p class="placar-jogo">Brasil 1 x 0 Suécia</p>
+                <p class="gols-jogo">Gol: Romário</p>
+            </div>
+        </div>
+
+        <div class="jogo-linha esquerda revelar">
+            <div class="lance-jogo">
+                <img src="videos-imagens-94/tempo-italia.jpg" alt="Final Brasil x Itália 1994">
+                <video src="videos-imagens-94/tempo-italia.mp4" loop muted></video>
+            </div>
+            <div class="ponto-timeline"></div>
+            <div class="info-jogo">
+                <span class="fase">Final — 17/07/1994</span>
+                <p class="placar-jogo">Brasil 0 (3) x (2) 0 Itália</p>
+                <p class="gols-jogo">Tetracampeonato nos pênaltis</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+        <!-- NAVEGAÇÃO ENTRE COPAS -->
+        <nav class="nav-copas revelar">
+            <a href="copa-1970.html"><span class="rotulo-nav">« Copa anterior</span><span class="ano-nav">1970</span></a>
+            <a href="copa-2002.html"><span class="rotulo-nav">Próxima copa »</span><span class="ano-nav">2002</span></a>
+        </nav>
+
+    </main>
+
+    <!-- LIGHTBOX (MODAL) -->
+    <div id="lightbox" class="lightbox-overlay">
+        <span class="lightbox-fechar">&times;</span>
+        <div class="lightbox-conteudo">
+            <img id="lightbox-img" src="" alt="Imagem Ampliada">
+            <div id="lightbox-legenda" class="lightbox-texto"></div>
+        </div>
+    </div>
+
+    <footer>
+        <img src="imagens/iserj.png" alt="logo-iserj" class="logo-iserj">
+        <p>Antônio Carlos | Turma 1107 | Ferramentas para Web | ISERJ 2026</p>
+    </footer>
+
+    <!-- SEU NOVO ARQUIVO DE SCRIPTS -->
+    <script src="copas.js"></script>
+</body>
+</html>
